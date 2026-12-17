@@ -9,7 +9,7 @@ from PIL import Image
 
 st.set_page_config(page_title="CBIR Makanan Indonesia", page_icon="🍛", layout="wide")
 
-ART = Path(__file__).parent / "artifacts"
+ART = Path(__file__).parent / "artifacts" / "artifacts"
 IMG_SIZE = 224
 
 
