@@ -1,0 +1,5193 @@
+idx,label_name
+0,Gado-Gado
+1,Soto
+2,Sate
+3,Ikan Goreng
+4,Rawon
+5,Ayam Goreng
+6,Soto
+7,Ikan Goreng
+8,Ayam Goreng
+9,Nasi Goreng
+10,Burger
+11,Soto
+12,Gado-Gado
+13,Rendang
+14,Rawon
+15,Burger
+16,Rawon
+17,Nasi Padang
+18,Ayam Goreng
+19,Mie Goreng
+20,Mie Goreng
+21,Nasi Goreng
+22,Pizza
+23,Ayam Goreng
+24,Burger
+25,Pizza
+26,Burger
+27,Soto
+28,Gado-Gado
+29,Nasi Goreng
+30,Pizza
+31,Nasi Padang
+32,Mie Goreng
+33,Gado-Gado
+34,Soto
+35,Burger
+36,Mie Goreng
+37,Rendang
+38,Gado-Gado
+39,Mie Goreng
+40,Rendang
+41,Sate
+42,Nasi Goreng
+43,Sate
+44,Soto
+45,Sate
+46,Ikan Goreng
+47,Pizza
+48,Ayam Goreng
+49,Soto
+50,Mie Goreng
+51,Ikan Goreng
+52,Sate
+53,French Fries
+54,Mie Goreng
+55,Nasi Padang
+56,Gado-Gado
+57,Pizza
+58,Mie Goreng
+59,Ikan Goreng
+60,Soto
+61,French Fries
+62,Nasi Goreng
+63,Ayam Goreng
+64,French Fries
+65,Ayam Goreng
+66,Rawon
+67,Burger
+68,Nasi Goreng
+69,Gado-Gado
+70,Rawon
+71,Pizza
+72,Rendang
+73,Burger
+74,Burger
+75,Ikan Goreng
+76,Rendang
+77,Ikan Goreng
+78,Pizza
+79,Soto
+80,French Fries
+81,Rendang
+82,Rawon
+83,Nasi Padang
+84,Ikan Goreng
+85,Ikan Goreng
+86,Sate
+87,French Fries
+88,Nasi Padang
+89,Mie Goreng
+90,Nasi Padang
+91,Pizza
+92,Soto
+93,Nasi Padang
+94,Rawon
+95,French Fries
+96,Burger
+97,Nasi Padang
+98,Ikan Goreng
+99,French Fries
+100,Rendang
+101,Sate
+102,Nasi Goreng
+103,Rendang
+104,Rendang
+105,Nasi Padang
+106,Rendang
+107,Ayam Goreng
+108,Soto
+109,Soto
+110,Rendang
+111,Soto
+112,Gado-Gado
+113,Pizza
+114,Rendang
+115,Ayam Goreng
+116,Burger
+117,Gado-Gado
+118,Burger
+119,Rendang
+120,Nasi Padang
+121,Ikan Goreng
+122,Soto
+123,Sate
+124,Pizza
+125,Rendang
+126,Rendang
+127,Gado-Gado
+128,Nasi Padang
+129,Ayam Goreng
+130,Pizza
+131,Rendang
+132,Nasi Padang
+133,Burger
+134,Gado-Gado
+135,Gado-Gado
+136,Pizza
+137,Nasi Padang
+138,Burger
+139,Rendang
+140,Pizza
+141,Rendang
+142,Nasi Goreng
+143,Ikan Goreng
+144,Gado-Gado
+145,Rendang
+146,Ayam Goreng
+147,Rendang
+148,Rawon
+149,Soto
+150,Rawon
+151,Soto
+152,Burger
+153,Nasi Padang
+154,Sate
+155,Rawon
+156,French Fries
+157,Rendang
+158,Nasi Padang
+159,Pizza
+160,Gado-Gado
+161,Gado-Gado
+162,Rawon
+163,Nasi Goreng
+164,Nasi Padang
+165,Rawon
+166,Nasi Padang
+167,Rendang
+168,Ayam Goreng
+169,Ayam Goreng
+170,Soto
+171,Ayam Goreng
+172,Ikan Goreng
+173,Nasi Goreng
+174,Gado-Gado
+175,Pizza
+176,Nasi Padang
+177,Mie Goreng
+178,Nasi Padang
+179,Ayam Goreng
+180,Sate
+181,Ikan Goreng
+182,French Fries
+183,Ikan Goreng
+184,Soto
+185,Pizza
+186,Mie Goreng
+187,Nasi Goreng
+188,Nasi Padang
+189,French Fries
+190,Gado-Gado
+191,French Fries
+192,Nasi Padang
+193,Soto
+194,Pizza
+195,Nasi Padang
+196,Nasi Padang
+197,Ayam Goreng
+198,French Fries
+199,Sate
+200,French Fries
+201,Soto
+202,Ikan Goreng
+203,Gado-Gado
+204,Ikan Goreng
+205,Nasi Goreng
+206,Sate
+207,Nasi Goreng
+208,French Fries
+209,Nasi Goreng
+210,Mie Goreng
+211,Nasi Padang
+212,Rawon
+213,Soto
+214,Ikan Goreng
+215,Soto
+216,Ikan Goreng
+217,Mie Goreng
+218,French Fries
+219,Ayam Goreng
+220,French Fries
+221,Nasi Goreng
+222,Burger
+223,Pizza
+224,Rendang
+225,Rendang
+226,Soto
+227,Nasi Padang
+228,Ikan Goreng
+229,Soto
+230,Nasi Padang
+231,French Fries
+232,Burger
+233,Nasi Goreng
+234,Ayam Goreng
+235,Burger
+236,Ayam Goreng
+237,Sate
+238,Sate
+239,Ikan Goreng
+240,Ikan Goreng
+241,Soto
+242,Pizza
+243,Ayam Goreng
+244,Pizza
+245,Pizza
+246,Sate
+247,Mie Goreng
+248,Nasi Padang
+249,Gado-Gado
+250,Gado-Gado
+251,Gado-Gado
+252,Gado-Gado
+253,Burger
+254,Burger
+255,Burger
+256,Mie Goreng
+257,Ikan Goreng
+258,Burger
+259,Ayam Goreng
+260,Soto
+261,Rendang
+262,Nasi Goreng
+263,French Fries
+264,Rawon
+265,Rawon
+266,Ayam Goreng
+267,Rendang
+268,Pizza
+269,Ayam Goreng
+270,Burger
+271,French Fries
+272,Sate
+273,Mie Goreng
+274,Gado-Gado
+275,Nasi Goreng
+276,Ikan Goreng
+277,Nasi Padang
+278,Burger
+279,Rawon
+280,Rendang
+281,Nasi Goreng
+282,Nasi Goreng
+283,Nasi Goreng
+284,Pizza
+285,Burger
+286,Nasi Padang
+287,Nasi Padang
+288,Ikan Goreng
+289,Nasi Goreng
+290,Ikan Goreng
+291,Gado-Gado
+292,Ayam Goreng
+293,Sate
+294,Sate
+295,Mie Goreng
+296,Nasi Padang
+297,Ikan Goreng
+298,Rendang
+299,Pizza
+300,Pizza
+301,Burger
+302,Nasi Goreng
+303,Rendang
+304,Nasi Padang
+305,Rendang
+306,Nasi Padang
+307,Gado-Gado
+308,Rawon
+309,Ikan Goreng
+310,Rendang
+311,Pizza
+312,Mie Goreng
+313,Nasi Goreng
+314,Burger
+315,Gado-Gado
+316,Mie Goreng
+317,Ikan Goreng
+318,Rawon
+319,Nasi Goreng
+320,Ayam Goreng
+321,Sate
+322,Burger
+323,Gado-Gado
+324,Ikan Goreng
+325,Ayam Goreng
+326,Rendang
+327,Soto
+328,Rendang
+329,Pizza
+330,Nasi Goreng
+331,Nasi Goreng
+332,Mie Goreng
+333,Pizza
+334,Gado-Gado
+335,Nasi Padang
+336,Pizza
+337,Rendang
+338,Rawon
+339,Burger
+340,Ikan Goreng
+341,Gado-Gado
+342,Rawon
+343,Sate
+344,Soto
+345,Mie Goreng
+346,Soto
+347,Gado-Gado
+348,Burger
+349,Pizza
+350,Ayam Goreng
+351,Soto
+352,Nasi Padang
+353,Rendang
+354,Ayam Goreng
+355,Sate
+356,French Fries
+357,Ayam Goreng
+358,Nasi Goreng
+359,Rendang
+360,Nasi Padang
+361,Gado-Gado
+362,Nasi Goreng
+363,Gado-Gado
+364,Ikan Goreng
+365,Mie Goreng
+366,Pizza
+367,Rawon
+368,Ayam Goreng
+369,Nasi Goreng
+370,Nasi Padang
+371,French Fries
+372,Burger
+373,Sate
+374,Pizza
+375,French Fries
+376,Mie Goreng
+377,Ayam Goreng
+378,Mie Goreng
+379,Nasi Goreng
+380,Soto
+381,French Fries
+382,Ayam Goreng
+383,Mie Goreng
+384,Pizza
+385,Ikan Goreng
+386,Pizza
+387,Ikan Goreng
+388,Nasi Goreng
+389,Soto
+390,Rendang
+391,Nasi Padang
+392,Soto
+393,Ayam Goreng
+394,Burger
+395,Gado-Gado
+396,Mie Goreng
+397,Nasi Padang
+398,Nasi Padang
+399,Burger
+400,Gado-Gado
+401,Pizza
+402,Nasi Goreng
+403,Mie Goreng
+404,Soto
+405,Mie Goreng
+406,Rendang
+407,Nasi Goreng
+408,Soto
+409,Nasi Goreng
+410,Rendang
+411,Gado-Gado
+412,Nasi Goreng
+413,Pizza
+414,Rendang
+415,Pizza
+416,Soto
+417,Mie Goreng
+418,Pizza
+419,Ayam Goreng
+420,Mie Goreng
+421,Rendang
+422,Soto
+423,Rendang
+424,Soto
+425,Soto
+426,Mie Goreng
+427,Rendang
+428,Rendang
+429,Soto
+430,Rendang
+431,Burger
+432,Mie Goreng
+433,Soto
+434,Ayam Goreng
+435,Nasi Goreng
+436,Pizza
+437,Nasi Padang
+438,Rawon
+439,Sate
+440,Gado-Gado
+441,Gado-Gado
+442,French Fries
+443,Nasi Padang
+444,French Fries
+445,Nasi Goreng
+446,Mie Goreng
+447,Rawon
+448,Nasi Goreng
+449,Pizza
+450,Nasi Goreng
+451,Burger
+452,French Fries
+453,Pizza
+454,Rendang
+455,Pizza
+456,Rawon
+457,Nasi Goreng
+458,Rawon
+459,Gado-Gado
+460,Sate
+461,Mie Goreng
+462,Rawon
+463,French Fries
+464,Sate
+465,Rendang
+466,Ayam Goreng
+467,Sate
+468,Gado-Gado
+469,Ayam Goreng
+470,Nasi Padang
+471,Sate
+472,Sate
+473,French Fries
+474,Mie Goreng
+475,Gado-Gado
+476,Ayam Goreng
+477,Mie Goreng
+478,Sate
+479,Gado-Gado
+480,Ayam Goreng
+481,Pizza
+482,Ikan Goreng
+483,Pizza
+484,Rendang
+485,Ikan Goreng
+486,French Fries
+487,Mie Goreng
+488,Ikan Goreng
+489,French Fries
+490,Burger
+491,Pizza
+492,Rendang
+493,Gado-Gado
+494,Nasi Padang
+495,Pizza
+496,Gado-Gado
+497,Soto
+498,French Fries
+499,Rawon
+500,Soto
+501,Mie Goreng
+502,Pizza
+503,Ayam Goreng
+504,Burger
+505,Burger
+506,Rawon
+507,Rendang
+508,Rawon
+509,Mie Goreng
+510,Gado-Gado
+511,Nasi Goreng
+512,Ayam Goreng
+513,Ikan Goreng
+514,Rawon
+515,French Fries
+516,Ikan Goreng
+517,Rawon
+518,Soto
+519,Pizza
+520,Gado-Gado
+521,Nasi Goreng
+522,Nasi Padang
+523,Ikan Goreng
+524,Mie Goreng
+525,Soto
+526,French Fries
+527,Rawon
+528,Sate
+529,Gado-Gado
+530,Nasi Padang
+531,Nasi Goreng
+532,Pizza
+533,Rendang
+534,Ikan Goreng
+535,Pizza
+536,Nasi Padang
+537,Soto
+538,Soto
+539,Rendang
+540,Ikan Goreng
+541,Soto
+542,Nasi Padang
+543,Nasi Goreng
+544,Pizza
+545,Rawon
+546,French Fries
+547,Pizza
+548,Burger
+549,Gado-Gado
+550,Ayam Goreng
+551,French Fries
+552,French Fries
+553,French Fries
+554,Nasi Padang
+555,Ikan Goreng
+556,Ayam Goreng
+557,Gado-Gado
+558,Rendang
+559,Rendang
+560,Mie Goreng
+561,Ikan Goreng
+562,Mie Goreng
+563,Rendang
+564,Pizza
+565,Nasi Goreng
+566,Nasi Goreng
+567,Pizza
+568,Ikan Goreng
+569,Pizza
+570,French Fries
+571,Burger
+572,Rawon
+573,French Fries
+574,Mie Goreng
+575,Gado-Gado
+576,Sate
+577,Ayam Goreng
+578,Nasi Goreng
+579,Nasi Padang
+580,Gado-Gado
+581,Pizza
+582,Rawon
+583,Soto
+584,Rendang
+585,French Fries
+586,Burger
+587,Rawon
+588,Soto
+589,Sate
+590,Rendang
+591,Sate
+592,French Fries
+593,Nasi Goreng
+594,Ikan Goreng
+595,Ayam Goreng
+596,Ikan Goreng
+597,Ayam Goreng
+598,Sate
+599,Burger
+600,Nasi Goreng
+601,Burger
+602,Burger
+603,French Fries
+604,Ikan Goreng
+605,Ikan Goreng
+606,Ayam Goreng
+607,Ayam Goreng
+608,Sate
+609,Gado-Gado
+610,Ayam Goreng
+611,Ikan Goreng
+612,Soto
+613,Ayam Goreng
+614,Nasi Padang
+615,Nasi Goreng
+616,Ayam Goreng
+617,French Fries
+618,Soto
+619,Sate
+620,Nasi Goreng
+621,Mie Goreng
+622,Mie Goreng
+623,Rendang
+624,Rendang
+625,Rendang
+626,Gado-Gado
+627,Nasi Goreng
+628,Soto
+629,Sate
+630,Ikan Goreng
+631,Mie Goreng
+632,Rawon
+633,Pizza
+634,Nasi Padang
+635,Nasi Goreng
+636,Mie Goreng
+637,Ayam Goreng
+638,Burger
+639,Rawon
+640,Ikan Goreng
+641,Pizza
+642,Gado-Gado
+643,Gado-Gado
+644,Nasi Padang
+645,French Fries
+646,Nasi Padang
+647,Nasi Goreng
+648,Ikan Goreng
+649,Pizza
+650,Ayam Goreng
+651,Pizza
+652,Ikan Goreng
+653,Mie Goreng
+654,Sate
+655,Sate
+656,Nasi Goreng
+657,Nasi Padang
+658,Ikan Goreng
+659,Soto
+660,Ikan Goreng
+661,Pizza
+662,Soto
+663,Ayam Goreng
+664,Pizza
+665,Ikan Goreng
+666,Nasi Goreng
+667,Soto
+668,Mie Goreng
+669,Ayam Goreng
+670,Rendang
+671,Nasi Goreng
+672,French Fries
+673,French Fries
+674,Nasi Padang
+675,Sate
+676,Mie Goreng
+677,Pizza
+678,Sate
+679,Sate
+680,Ikan Goreng
+681,Sate
+682,Rendang
+683,Rawon
+684,Ikan Goreng
+685,Soto
+686,Pizza
+687,Mie Goreng
+688,Burger
+689,Sate
+690,Nasi Padang
+691,Gado-Gado
+692,Rendang
+693,Rawon
+694,French Fries
+695,Mie Goreng
+696,Soto
+697,Rawon
+698,Nasi Goreng
+699,Rawon
+700,French Fries
+701,Ikan Goreng
+702,Gado-Gado
+703,Burger
+704,Pizza
+705,Nasi Padang
+706,Rawon
+707,Pizza
+708,Sate
+709,Rendang
+710,Ikan Goreng
+711,Nasi Goreng
+712,Ayam Goreng
+713,Sate
+714,Sate
+715,Pizza
+716,Nasi Goreng
+717,Rendang
+718,Ikan Goreng
+719,French Fries
+720,Pizza
+721,Rendang
+722,Burger
+723,Ikan Goreng
+724,Sate
+725,Gado-Gado
+726,French Fries
+727,Nasi Goreng
+728,Burger
+729,Rawon
+730,Gado-Gado
+731,Soto
+732,Burger
+733,Pizza
+734,Rendang
+735,French Fries
+736,Ikan Goreng
+737,Soto
+738,Sate
+739,Ayam Goreng
+740,Nasi Goreng
+741,Rendang
+742,Burger
+743,Gado-Gado
+744,Burger
+745,Ikan Goreng
+746,Ikan Goreng
+747,Ikan Goreng
+748,French Fries
+749,Mie Goreng
+750,Ayam Goreng
+751,Sate
+752,Gado-Gado
+753,Nasi Goreng
+754,Sate
+755,Burger
+756,Burger
+757,Soto
+758,Nasi Padang
+759,Mie Goreng
+760,Pizza
+761,Nasi Goreng
+762,Rendang
+763,Burger
+764,Nasi Goreng
+765,Gado-Gado
+766,Mie Goreng
+767,Mie Goreng
+768,Nasi Padang
+769,French Fries
+770,Burger
+771,Mie Goreng
+772,Nasi Padang
+773,Burger
+774,Nasi Goreng
+775,Rendang
+776,Soto
+777,Rawon
+778,Ayam Goreng
+779,Ikan Goreng
+780,Pizza
+781,Ayam Goreng
+782,Sate
+783,Nasi Goreng
+784,Nasi Goreng
+785,Gado-Gado
+786,Pizza
+787,Mie Goreng
+788,Soto
+789,Rendang
+790,Nasi Padang
+791,French Fries
+792,Rendang
+793,Mie Goreng
+794,Ikan Goreng
+795,Ayam Goreng
+796,Ikan Goreng
+797,Rendang
+798,Rawon
+799,Ikan Goreng
+800,Sate
+801,Rawon
+802,Ikan Goreng
+803,Rawon
+804,Sate
+805,Soto
+806,Pizza
+807,Ayam Goreng
+808,Pizza
+809,Soto
+810,Rawon
+811,Sate
+812,Nasi Goreng
+813,Soto
+814,Pizza
+815,Ikan Goreng
+816,Pizza
+817,French Fries
+818,Gado-Gado
+819,Sate
+820,Gado-Gado
+821,Ayam Goreng
+822,Sate
+823,Mie Goreng
+824,Burger
+825,Gado-Gado
+826,Ikan Goreng
+827,Burger
+828,Nasi Goreng
+829,Ikan Goreng
+830,Soto
+831,Mie Goreng
+832,Soto
+833,Nasi Padang
+834,Rendang
+835,Ayam Goreng
+836,Nasi Goreng
+837,Gado-Gado
+838,Mie Goreng
+839,Rawon
+840,Rendang
+841,Rendang
+842,Ayam Goreng
+843,Ayam Goreng
+844,Gado-Gado
+845,Nasi Padang
+846,Sate
+847,Rendang
+848,French Fries
+849,Mie Goreng
+850,Gado-Gado
+851,Gado-Gado
+852,Ikan Goreng
+853,Sate
+854,French Fries
+855,Ayam Goreng
+856,Nasi Padang
+857,Ayam Goreng
+858,Ayam Goreng
+859,Rendang
+860,Rendang
+861,Nasi Goreng
+862,Ayam Goreng
+863,Ayam Goreng
+864,Ayam Goreng
+865,Ikan Goreng
+866,Ayam Goreng
+867,Mie Goreng
+868,Ayam Goreng
+869,Burger
+870,Rendang
+871,Mie Goreng
+872,Mie Goreng
+873,Ikan Goreng
+874,French Fries
+875,Mie Goreng
+876,Mie Goreng
+877,Nasi Padang
+878,Rendang
+879,Mie Goreng
+880,Pizza
+881,Ikan Goreng
+882,Nasi Goreng
+883,Sate
+884,Burger
+885,Burger
+886,Rendang
+887,Burger
+888,Burger
+889,Rendang
+890,Nasi Goreng
+891,Soto
+892,Nasi Padang
+893,Ikan Goreng
+894,Mie Goreng
+895,Ayam Goreng
+896,Sate
+897,Nasi Padang
+898,Burger
+899,Gado-Gado
+900,Nasi Goreng
+901,Ayam Goreng
+902,Nasi Goreng
+903,Pizza
+904,Nasi Goreng
+905,Nasi Goreng
+906,Nasi Padang
+907,Pizza
+908,Gado-Gado
+909,Rawon
+910,Rawon
+911,Nasi Goreng
+912,Nasi Padang
+913,Nasi Padang
+914,Pizza
+915,Pizza
+916,Gado-Gado
+917,Sate
+918,Soto
+919,Nasi Goreng
+920,Rendang
+921,Soto
+922,Mie Goreng
+923,Rendang
+924,Rawon
+925,Mie Goreng
+926,Nasi Padang
+927,Pizza
+928,Nasi Padang
+929,Rendang
+930,Rawon
+931,Rendang
+932,Rendang
+933,Nasi Goreng
+934,Mie Goreng
+935,Rawon
+936,Rawon
+937,Ayam Goreng
+938,Mie Goreng
+939,Ayam Goreng
+940,Mie Goreng
+941,Rendang
+942,Nasi Padang
+943,Burger
+944,Nasi Goreng
+945,Nasi Goreng
+946,Soto
+947,Sate
+948,Gado-Gado
+949,Gado-Gado
+950,Ayam Goreng
+951,Nasi Goreng
+952,Rawon
+953,French Fries
+954,Rendang
+955,Gado-Gado
+956,Mie Goreng
+957,Nasi Padang
+958,Ayam Goreng
+959,Gado-Gado
+960,Sate
+961,Rendang
+962,Nasi Padang
+963,Burger
+964,Burger
+965,Nasi Goreng
+966,Mie Goreng
+967,Nasi Goreng
+968,Ayam Goreng
+969,Mie Goreng
+970,Nasi Padang
+971,Pizza
+972,Ikan Goreng
+973,Nasi Padang
+974,Ikan Goreng
+975,Sate
+976,Pizza
+977,French Fries
+978,Ikan Goreng
+979,Nasi Padang
+980,Sate
+981,Burger
+982,Gado-Gado
+983,Burger
+984,Rendang
+985,Nasi Padang
+986,Sate
+987,Pizza
+988,Burger
+989,Sate
+990,Gado-Gado
+991,Sate
+992,Nasi Goreng
+993,Mie Goreng
+994,Sate
+995,French Fries
+996,Gado-Gado
+997,Ayam Goreng
+998,Gado-Gado
+999,Soto
+1000,Rawon
+1001,Ikan Goreng
+1002,Rendang
+1003,Rawon
+1004,Sate
+1005,French Fries
+1006,Ayam Goreng
+1007,Pizza
+1008,Rawon
+1009,Rawon
+1010,Nasi Goreng
+1011,Sate
+1012,Ayam Goreng
+1013,Gado-Gado
+1014,Soto
+1015,Ikan Goreng
+1016,Nasi Goreng
+1017,Sate
+1018,Burger
+1019,Soto
+1020,Mie Goreng
+1021,Burger
+1022,Mie Goreng
+1023,Ikan Goreng
+1024,Pizza
+1025,Burger
+1026,Gado-Gado
+1027,Sate
+1028,Rendang
+1029,Pizza
+1030,Ayam Goreng
+1031,Rawon
+1032,Mie Goreng
+1033,Nasi Goreng
+1034,Rendang
+1035,Pizza
+1036,Rawon
+1037,Gado-Gado
+1038,Rawon
+1039,French Fries
+1040,Nasi Padang
+1041,Ikan Goreng
+1042,Ayam Goreng
+1043,Mie Goreng
+1044,French Fries
+1045,Mie Goreng
+1046,Rendang
+1047,Nasi Goreng
+1048,Nasi Goreng
+1049,Ikan Goreng
+1050,Nasi Padang
+1051,Gado-Gado
+1052,Nasi Goreng
+1053,Burger
+1054,French Fries
+1055,Nasi Goreng
+1056,Ayam Goreng
+1057,Rendang
+1058,Ayam Goreng
+1059,Burger
+1060,French Fries
+1061,Rawon
+1062,Soto
+1063,Nasi Goreng
+1064,Pizza
+1065,Gado-Gado
+1066,French Fries
+1067,Sate
+1068,Rendang
+1069,Burger
+1070,Soto
+1071,Pizza
+1072,Soto
+1073,Rawon
+1074,Sate
+1075,Ikan Goreng
+1076,Nasi Padang
+1077,French Fries
+1078,Nasi Padang
+1079,Pizza
+1080,Nasi Padang
+1081,French Fries
+1082,French Fries
+1083,Ayam Goreng
+1084,Pizza
+1085,French Fries
+1086,Sate
+1087,Rendang
+1088,Rendang
+1089,Nasi Padang
+1090,Rendang
+1091,Gado-Gado
+1092,Gado-Gado
+1093,French Fries
+1094,Nasi Padang
+1095,Nasi Goreng
+1096,Pizza
+1097,Ikan Goreng
+1098,French Fries
+1099,Ikan Goreng
+1100,Nasi Goreng
+1101,Rawon
+1102,Soto
+1103,Soto
+1104,French Fries
+1105,Sate
+1106,Rendang
+1107,French Fries
+1108,Burger
+1109,Sate
+1110,Burger
+1111,Ayam Goreng
+1112,Sate
+1113,Pizza
+1114,Mie Goreng
+1115,Soto
+1116,Rawon
+1117,Sate
+1118,French Fries
+1119,Ayam Goreng
+1120,Sate
+1121,Gado-Gado
+1122,Soto
+1123,French Fries
+1124,Gado-Gado
+1125,Mie Goreng
+1126,Sate
+1127,Sate
+1128,Sate
+1129,Rawon
+1130,Ayam Goreng
+1131,Nasi Padang
+1132,Gado-Gado
+1133,Ayam Goreng
+1134,Nasi Padang
+1135,French Fries
+1136,Ayam Goreng
+1137,Nasi Padang
+1138,Sate
+1139,Nasi Goreng
+1140,Mie Goreng
+1141,Gado-Gado
+1142,Rawon
+1143,Pizza
+1144,Nasi Goreng
+1145,Pizza
+1146,Gado-Gado
+1147,Nasi Goreng
+1148,Ikan Goreng
+1149,Nasi Goreng
+1150,Ikan Goreng
+1151,Gado-Gado
+1152,Pizza
+1153,Ikan Goreng
+1154,Rawon
+1155,French Fries
+1156,Pizza
+1157,French Fries
+1158,Mie Goreng
+1159,Ayam Goreng
+1160,Rawon
+1161,Soto
+1162,Nasi Padang
+1163,Nasi Padang
+1164,Gado-Gado
+1165,Gado-Gado
+1166,Burger
+1167,Pizza
+1168,Mie Goreng
+1169,Rendang
+1170,Gado-Gado
+1171,Burger
+1172,Mie Goreng
+1173,Nasi Padang
+1174,Ikan Goreng
+1175,Gado-Gado
+1176,Rendang
+1177,Nasi Padang
+1178,Ayam Goreng
+1179,Soto
+1180,Ikan Goreng
+1181,Ikan Goreng
+1182,Rawon
+1183,Soto
+1184,Gado-Gado
+1185,Sate
+1186,Gado-Gado
+1187,Gado-Gado
+1188,Gado-Gado
+1189,Gado-Gado
+1190,Ikan Goreng
+1191,Rawon
+1192,Rawon
+1193,Rawon
+1194,Pizza
+1195,French Fries
+1196,French Fries
+1197,Burger
+1198,Nasi Padang
+1199,Soto
+1200,Sate
+1201,Ikan Goreng
+1202,Rawon
+1203,Soto
+1204,Gado-Gado
+1205,Sate
+1206,Ikan Goreng
+1207,Nasi Goreng
+1208,Sate
+1209,Rendang
+1210,Nasi Padang
+1211,Rendang
+1212,Mie Goreng
+1213,Nasi Goreng
+1214,Sate
+1215,Rawon
+1216,Burger
+1217,Burger
+1218,Soto
+1219,Ikan Goreng
+1220,Burger
+1221,Rawon
+1222,Soto
+1223,Ikan Goreng
+1224,Rendang
+1225,Burger
+1226,Rendang
+1227,Mie Goreng
+1228,Soto
+1229,Gado-Gado
+1230,Gado-Gado
+1231,Rawon
+1232,Burger
+1233,Nasi Goreng
+1234,Burger
+1235,Pizza
+1236,Mie Goreng
+1237,French Fries
+1238,Burger
+1239,Ikan Goreng
+1240,Rendang
+1241,Rawon
+1242,Nasi Goreng
+1243,Ikan Goreng
+1244,Mie Goreng
+1245,Rendang
+1246,Gado-Gado
+1247,Rawon
+1248,Mie Goreng
+1249,Gado-Gado
+1250,Burger
+1251,Gado-Gado
+1252,French Fries
+1253,Mie Goreng
+1254,Soto
+1255,Pizza
+1256,Soto
+1257,French Fries
+1258,Soto
+1259,French Fries
+1260,Soto
+1261,Burger
+1262,Mie Goreng
+1263,Sate
+1264,Soto
+1265,French Fries
+1266,Rendang
+1267,Soto
+1268,Gado-Gado
+1269,Nasi Padang
+1270,Sate
+1271,Ikan Goreng
+1272,Nasi Padang
+1273,Ayam Goreng
+1274,Nasi Goreng
+1275,Soto
+1276,Ikan Goreng
+1277,Soto
+1278,Sate
+1279,Sate
+1280,Ayam Goreng
+1281,Soto
+1282,Rendang
+1283,Ikan Goreng
+1284,Burger
+1285,Sate
+1286,Rawon
+1287,Burger
+1288,Pizza
+1289,Rawon
+1290,Nasi Goreng
+1291,Ikan Goreng
+1292,Rawon
+1293,Rawon
+1294,Gado-Gado
+1295,French Fries
+1296,Pizza
+1297,Ayam Goreng
+1298,Soto
+1299,Sate
+1300,Mie Goreng
+1301,Soto
+1302,Mie Goreng
+1303,Nasi Padang
+1304,Pizza
+1305,Ayam Goreng
+1306,Gado-Gado
+1307,Nasi Goreng
+1308,Soto
+1309,Gado-Gado
+1310,Nasi Goreng
+1311,Mie Goreng
+1312,Mie Goreng
+1313,Ikan Goreng
+1314,Pizza
+1315,Ikan Goreng
+1316,Nasi Padang
+1317,Pizza
+1318,Burger
+1319,Nasi Padang
+1320,Nasi Padang
+1321,French Fries
+1322,Nasi Goreng
+1323,Gado-Gado
+1324,Ikan Goreng
+1325,Gado-Gado
+1326,Nasi Padang
+1327,Nasi Goreng
+1328,Burger
+1329,Sate
+1330,Soto
+1331,Mie Goreng
+1332,Nasi Goreng
+1333,Sate
+1334,French Fries
+1335,Rawon
+1336,Nasi Goreng
+1337,Pizza
+1338,French Fries
+1339,French Fries
+1340,Burger
+1341,Nasi Goreng
+1342,Soto
+1343,Sate
+1344,Soto
+1345,Pizza
+1346,Nasi Goreng
+1347,Nasi Padang
+1348,Rawon
+1349,Ayam Goreng
+1350,Soto
+1351,Soto
+1352,Ikan Goreng
+1353,Nasi Goreng
+1354,Gado-Gado
+1355,Rawon
+1356,Burger
+1357,Ayam Goreng
+1358,Burger
+1359,Gado-Gado
+1360,French Fries
+1361,Nasi Goreng
+1362,Soto
+1363,Soto
+1364,Ikan Goreng
+1365,Nasi Goreng
+1366,Pizza
+1367,Burger
+1368,French Fries
+1369,Rendang
+1370,French Fries
+1371,Soto
+1372,Rawon
+1373,Rawon
+1374,Rendang
+1375,Ikan Goreng
+1376,Burger
+1377,Rendang
+1378,Ayam Goreng
+1379,Mie Goreng
+1380,Mie Goreng
+1381,Pizza
+1382,Ayam Goreng
+1383,French Fries
+1384,Nasi Padang
+1385,Nasi Goreng
+1386,Burger
+1387,Nasi Padang
+1388,Pizza
+1389,Pizza
+1390,French Fries
+1391,Rawon
+1392,Sate
+1393,Sate
+1394,Gado-Gado
+1395,Ikan Goreng
+1396,Pizza
+1397,Ayam Goreng
+1398,Nasi Padang
+1399,Sate
+1400,Pizza
+1401,Pizza
+1402,Gado-Gado
+1403,Pizza
+1404,Gado-Gado
+1405,Rendang
+1406,Ikan Goreng
+1407,Soto
+1408,Nasi Padang
+1409,Nasi Goreng
+1410,French Fries
+1411,Nasi Padang
+1412,French Fries
+1413,Nasi Goreng
+1414,Sate
+1415,Burger
+1416,Rendang
+1417,Nasi Goreng
+1418,Nasi Goreng
+1419,French Fries
+1420,Mie Goreng
+1421,Mie Goreng
+1422,French Fries
+1423,French Fries
+1424,Rawon
+1425,Nasi Goreng
+1426,Pizza
+1427,Sate
+1428,Nasi Padang
+1429,Nasi Goreng
+1430,Soto
+1431,French Fries
+1432,Soto
+1433,Rendang
+1434,Ayam Goreng
+1435,Nasi Goreng
+1436,Nasi Padang
+1437,Sate
+1438,Pizza
+1439,Sate
+1440,Ikan Goreng
+1441,Rendang
+1442,French Fries
+1443,Rendang
+1444,Soto
+1445,Burger
+1446,Mie Goreng
+1447,Gado-Gado
+1448,Ayam Goreng
+1449,Ayam Goreng
+1450,Gado-Gado
+1451,Mie Goreng
+1452,Ikan Goreng
+1453,Ikan Goreng
+1454,French Fries
+1455,Ayam Goreng
+1456,Ikan Goreng
+1457,French Fries
+1458,French Fries
+1459,Ikan Goreng
+1460,Burger
+1461,Soto
+1462,French Fries
+1463,Soto
+1464,Burger
+1465,Ayam Goreng
+1466,Sate
+1467,Sate
+1468,French Fries
+1469,French Fries
+1470,Soto
+1471,French Fries
+1472,Rawon
+1473,Mie Goreng
+1474,Mie Goreng
+1475,Rawon
+1476,Pizza
+1477,Mie Goreng
+1478,French Fries
+1479,Burger
+1480,Rendang
+1481,Pizza
+1482,Ikan Goreng
+1483,Rendang
+1484,Ikan Goreng
+1485,Rendang
+1486,Mie Goreng
+1487,Sate
+1488,Pizza
+1489,Pizza
+1490,Rawon
+1491,Pizza
+1492,Soto
+1493,Rendang
+1494,Sate
+1495,Pizza
+1496,Soto
+1497,Nasi Padang
+1498,Burger
+1499,Pizza
+1500,Rendang
+1501,Nasi Padang
+1502,Soto
+1503,Ayam Goreng
+1504,Rawon
+1505,Soto
+1506,Nasi Padang
+1507,Soto
+1508,Pizza
+1509,Mie Goreng
+1510,Rendang
+1511,Nasi Goreng
+1512,Nasi Padang
+1513,Nasi Goreng
+1514,Mie Goreng
+1515,Rendang
+1516,Pizza
+1517,French Fries
+1518,French Fries
+1519,Ayam Goreng
+1520,Rawon
+1521,Rawon
+1522,Nasi Goreng
+1523,Ikan Goreng
+1524,Soto
+1525,Soto
+1526,Sate
+1527,Pizza
+1528,Rawon
+1529,Sate
+1530,Ikan Goreng
+1531,Gado-Gado
+1532,Ikan Goreng
+1533,French Fries
+1534,Gado-Gado
+1535,French Fries
+1536,Pizza
+1537,Nasi Goreng
+1538,Gado-Gado
+1539,Nasi Padang
+1540,Soto
+1541,Mie Goreng
+1542,Pizza
+1543,Sate
+1544,Mie Goreng
+1545,Rendang
+1546,Pizza
+1547,Sate
+1548,Soto
+1549,Pizza
+1550,French Fries
+1551,Nasi Padang
+1552,Mie Goreng
+1553,Pizza
+1554,French Fries
+1555,Ikan Goreng
+1556,Gado-Gado
+1557,Rendang
+1558,Nasi Padang
+1559,Burger
+1560,Ikan Goreng
+1561,Soto
+1562,Rawon
+1563,Ikan Goreng
+1564,Gado-Gado
+1565,Gado-Gado
+1566,Gado-Gado
+1567,Mie Goreng
+1568,Nasi Padang
+1569,Sate
+1570,Rendang
+1571,Nasi Goreng
+1572,Soto
+1573,Soto
+1574,Nasi Padang
+1575,Soto
+1576,Burger
+1577,Ayam Goreng
+1578,Burger
+1579,Nasi Goreng
+1580,Rawon
+1581,Ikan Goreng
+1582,Pizza
+1583,Nasi Padang
+1584,Soto
+1585,Pizza
+1586,Rendang
+1587,Ikan Goreng
+1588,Burger
+1589,Soto
+1590,Rendang
+1591,French Fries
+1592,French Fries
+1593,Sate
+1594,Mie Goreng
+1595,French Fries
+1596,Ayam Goreng
+1597,Sate
+1598,French Fries
+1599,Gado-Gado
+1600,Nasi Goreng
+1601,Rawon
+1602,Nasi Padang
+1603,French Fries
+1604,Rawon
+1605,Nasi Padang
+1606,Mie Goreng
+1607,Rawon
+1608,Ikan Goreng
+1609,Rawon
+1610,Ikan Goreng
+1611,Mie Goreng
+1612,Ayam Goreng
+1613,French Fries
+1614,Rawon
+1615,Sate
+1616,French Fries
+1617,Gado-Gado
+1618,Sate
+1619,French Fries
+1620,Nasi Padang
+1621,Pizza
+1622,Nasi Padang
+1623,Rendang
+1624,Rawon
+1625,Rawon
+1626,Ayam Goreng
+1627,Nasi Padang
+1628,Sate
+1629,Rawon
+1630,Rendang
+1631,Nasi Goreng
+1632,Ikan Goreng
+1633,Mie Goreng
+1634,Ikan Goreng
+1635,Pizza
+1636,Mie Goreng
+1637,Rawon
+1638,Ayam Goreng
+1639,Burger
+1640,Burger
+1641,Sate
+1642,Nasi Padang
+1643,Rawon
+1644,Mie Goreng
+1645,Burger
+1646,Rawon
+1647,Soto
+1648,Pizza
+1649,Ayam Goreng
+1650,Pizza
+1651,Ikan Goreng
+1652,Sate
+1653,Sate
+1654,Soto
+1655,French Fries
+1656,Burger
+1657,Ayam Goreng
+1658,Gado-Gado
+1659,French Fries
+1660,Rawon
+1661,Ayam Goreng
+1662,Gado-Gado
+1663,Soto
+1664,Mie Goreng
+1665,Rawon
+1666,Rendang
+1667,Rendang
+1668,Nasi Goreng
+1669,Rawon
+1670,Ayam Goreng
+1671,Ayam Goreng
+1672,Burger
+1673,Mie Goreng
+1674,Soto
+1675,Sate
+1676,Pizza
+1677,Sate
+1678,Nasi Goreng
+1679,Mie Goreng
+1680,Soto
+1681,Pizza
+1682,Sate
+1683,French Fries
+1684,Nasi Padang
+1685,French Fries
+1686,Gado-Gado
+1687,Nasi Goreng
+1688,Soto
+1689,Pizza
+1690,Gado-Gado
+1691,Rawon
+1692,French Fries
+1693,Nasi Padang
+1694,Rendang
+1695,Gado-Gado
+1696,Soto
+1697,French Fries
+1698,Rawon
+1699,Mie Goreng
+1700,Rendang
+1701,Nasi Goreng
+1702,Pizza
+1703,Pizza
+1704,Sate
+1705,Mie Goreng
+1706,Nasi Padang
+1707,Nasi Padang
+1708,Rawon
+1709,Nasi Padang
+1710,Pizza
+1711,Gado-Gado
+1712,Nasi Goreng
+1713,Burger
+1714,Soto
+1715,French Fries
+1716,French Fries
+1717,Burger
+1718,Ayam Goreng
+1719,French Fries
+1720,Nasi Goreng
+1721,Ikan Goreng
+1722,Ikan Goreng
+1723,Rendang
+1724,Sate
+1725,Nasi Padang
+1726,Ikan Goreng
+1727,Mie Goreng
+1728,Pizza
+1729,French Fries
+1730,Ikan Goreng
+1731,Nasi Goreng
+1732,Ayam Goreng
+1733,Nasi Padang
+1734,Pizza
+1735,Ikan Goreng
+1736,Burger
+1737,Nasi Padang
+1738,Rendang
+1739,Nasi Padang
+1740,Mie Goreng
+1741,Rendang
+1742,Mie Goreng
+1743,Rendang
+1744,Soto
+1745,Sate
+1746,Pizza
+1747,Ayam Goreng
+1748,Ayam Goreng
+1749,Burger
+1750,Rawon
+1751,Soto
+1752,Ikan Goreng
+1753,Ikan Goreng
+1754,Ikan Goreng
+1755,Nasi Goreng
+1756,Soto
+1757,Burger
+1758,Nasi Goreng
+1759,French Fries
+1760,Nasi Goreng
+1761,Rawon
+1762,Rendang
+1763,Nasi Padang
+1764,Burger
+1765,Burger
+1766,Rawon
+1767,Burger
+1768,Sate
+1769,Ayam Goreng
+1770,Rawon
+1771,Burger
+1772,Pizza
+1773,Rawon
+1774,Rendang
+1775,Ayam Goreng
+1776,Burger
+1777,Burger
+1778,Ikan Goreng
+1779,Soto
+1780,Gado-Gado
+1781,Ayam Goreng
+1782,Rendang
+1783,Pizza
+1784,Rawon
+1785,Nasi Goreng
+1786,Pizza
+1787,Ayam Goreng
+1788,Rendang
+1789,French Fries
+1790,Soto
+1791,Pizza
+1792,Sate
+1793,Soto
+1794,Soto
+1795,Rawon
+1796,Burger
+1797,Soto
+1798,Gado-Gado
+1799,Pizza
+1800,Ayam Goreng
+1801,Nasi Padang
+1802,Ikan Goreng
+1803,Nasi Padang
+1804,Rendang
+1805,Ikan Goreng
+1806,Soto
+1807,Ikan Goreng
+1808,Ayam Goreng
+1809,Ayam Goreng
+1810,Soto
+1811,Nasi Padang
+1812,Burger
+1813,Gado-Gado
+1814,Ayam Goreng
+1815,Rendang
+1816,Gado-Gado
+1817,Gado-Gado
+1818,Rendang
+1819,Nasi Padang
+1820,Nasi Padang
+1821,Sate
+1822,Ayam Goreng
+1823,Pizza
+1824,Nasi Goreng
+1825,Burger
+1826,Burger
+1827,Nasi Padang
+1828,Rawon
+1829,Burger
+1830,Nasi Padang
+1831,Gado-Gado
+1832,Burger
+1833,Ikan Goreng
+1834,Ayam Goreng
+1835,Rawon
+1836,Ayam Goreng
+1837,French Fries
+1838,Ikan Goreng
+1839,Ikan Goreng
+1840,Burger
+1841,Rendang
+1842,Rawon
+1843,Gado-Gado
+1844,Rawon
+1845,Ayam Goreng
+1846,Rendang
+1847,Pizza
+1848,Gado-Gado
+1849,Sate
+1850,French Fries
+1851,Soto
+1852,Ayam Goreng
+1853,Ikan Goreng
+1854,Burger
+1855,Ayam Goreng
+1856,Rawon
+1857,Ikan Goreng
+1858,Ikan Goreng
+1859,Gado-Gado
+1860,Sate
+1861,Ayam Goreng
+1862,Nasi Padang
+1863,French Fries
+1864,Soto
+1865,Sate
+1866,Mie Goreng
+1867,Nasi Padang
+1868,Gado-Gado
+1869,Rawon
+1870,French Fries
+1871,Pizza
+1872,Rawon
+1873,Rendang
+1874,Burger
+1875,Nasi Padang
+1876,Pizza
+1877,Nasi Goreng
+1878,Rendang
+1879,Gado-Gado
+1880,Burger
+1881,Rawon
+1882,Pizza
+1883,Sate
+1884,Soto
+1885,Burger
+1886,Sate
+1887,Gado-Gado
+1888,Ayam Goreng
+1889,Pizza
+1890,Rawon
+1891,Mie Goreng
+1892,Rawon
+1893,Rawon
+1894,French Fries
+1895,Nasi Goreng
+1896,Mie Goreng
+1897,Rawon
+1898,Ikan Goreng
+1899,Rawon
+1900,Soto
+1901,Nasi Goreng
+1902,Nasi Goreng
+1903,Rendang
+1904,Ayam Goreng
+1905,Nasi Goreng
+1906,Ikan Goreng
+1907,Gado-Gado
+1908,Ayam Goreng
+1909,Nasi Padang
+1910,Gado-Gado
+1911,Gado-Gado
+1912,Burger
+1913,Soto
+1914,Ikan Goreng
+1915,Rawon
+1916,Ikan Goreng
+1917,Gado-Gado
+1918,Sate
+1919,Burger
+1920,Mie Goreng
+1921,Ikan Goreng
+1922,Mie Goreng
+1923,Rendang
+1924,Ayam Goreng
+1925,Gado-Gado
+1926,Rendang
+1927,Nasi Padang
+1928,Nasi Padang
+1929,Pizza
+1930,Nasi Goreng
+1931,Rawon
+1932,Rendang
+1933,Gado-Gado
+1934,Mie Goreng
+1935,Mie Goreng
+1936,Sate
+1937,Pizza
+1938,Ayam Goreng
+1939,Ikan Goreng
+1940,Nasi Padang
+1941,Mie Goreng
+1942,French Fries
+1943,Sate
+1944,Nasi Padang
+1945,Ayam Goreng
+1946,Mie Goreng
+1947,Ayam Goreng
+1948,Ikan Goreng
+1949,Nasi Goreng
+1950,Ayam Goreng
+1951,Ikan Goreng
+1952,Nasi Goreng
+1953,Gado-Gado
+1954,Nasi Goreng
+1955,Rawon
+1956,Gado-Gado
+1957,Nasi Goreng
+1958,Rawon
+1959,Rendang
+1960,Rendang
+1961,Pizza
+1962,Soto
+1963,Rawon
+1964,Burger
+1965,Burger
+1966,Rawon
+1967,Nasi Padang
+1968,Gado-Gado
+1969,Ikan Goreng
+1970,Ayam Goreng
+1971,Mie Goreng
+1972,Pizza
+1973,Rendang
+1974,Sate
+1975,French Fries
+1976,Gado-Gado
+1977,Sate
+1978,Nasi Padang
+1979,Mie Goreng
+1980,Soto
+1981,Ikan Goreng
+1982,Soto
+1983,Rawon
+1984,Burger
+1985,Ikan Goreng
+1986,Nasi Goreng
+1987,Soto
+1988,Burger
+1989,Mie Goreng
+1990,Burger
+1991,Soto
+1992,Mie Goreng
+1993,Mie Goreng
+1994,Rawon
+1995,Sate
+1996,Pizza
+1997,Gado-Gado
+1998,Gado-Gado
+1999,French Fries
+2000,Sate
+2001,Mie Goreng
+2002,Rendang
+2003,Nasi Padang
+2004,Ikan Goreng
+2005,French Fries
+2006,Burger
+2007,Pizza
+2008,Mie Goreng
+2009,French Fries
+2010,Soto
+2011,Soto
+2012,Burger
+2013,Soto
+2014,Rendang
+2015,Pizza
+2016,Gado-Gado
+2017,Pizza
+2018,French Fries
+2019,Burger
+2020,Nasi Goreng
+2021,Pizza
+2022,Sate
+2023,Nasi Goreng
+2024,Sate
+2025,Pizza
+2026,Soto
+2027,Nasi Padang
+2028,Gado-Gado
+2029,Nasi Goreng
+2030,Rawon
+2031,Ayam Goreng
+2032,Rawon
+2033,Gado-Gado
+2034,Ikan Goreng
+2035,Burger
+2036,Nasi Goreng
+2037,Pizza
+2038,French Fries
+2039,Rawon
+2040,Rawon
+2041,Pizza
+2042,Rawon
+2043,Rendang
+2044,Burger
+2045,French Fries
+2046,Mie Goreng
+2047,Gado-Gado
+2048,Rawon
+2049,Burger
+2050,Soto
+2051,Nasi Padang
+2052,French Fries
+2053,Mie Goreng
+2054,Mie Goreng
+2055,Sate
+2056,Rendang
+2057,Rawon
+2058,Burger
+2059,Gado-Gado
+2060,Soto
+2061,Ayam Goreng
+2062,Soto
+2063,Burger
+2064,Burger
+2065,Nasi Padang
+2066,Ikan Goreng
+2067,Ikan Goreng
+2068,Nasi Goreng
+2069,Gado-Gado
+2070,Rawon
+2071,Nasi Goreng
+2072,Pizza
+2073,Ikan Goreng
+2074,Rendang
+2075,Burger
+2076,Sate
+2077,Rendang
+2078,Rawon
+2079,Ayam Goreng
+2080,Sate
+2081,Mie Goreng
+2082,Nasi Padang
+2083,Burger
+2084,Ayam Goreng
+2085,Burger
+2086,Burger
+2087,Pizza
+2088,Burger
+2089,Mie Goreng
+2090,Gado-Gado
+2091,Burger
+2092,Ikan Goreng
+2093,Pizza
+2094,Ayam Goreng
+2095,Ayam Goreng
+2096,French Fries
+2097,Rawon
+2098,French Fries
+2099,Mie Goreng
+2100,French Fries
+2101,Nasi Padang
+2102,Sate
+2103,Gado-Gado
+2104,Pizza
+2105,Sate
+2106,Nasi Padang
+2107,Pizza
+2108,Mie Goreng
+2109,Rawon
+2110,French Fries
+2111,Soto
+2112,Rawon
+2113,Pizza
+2114,Nasi Goreng
+2115,Sate
+2116,Mie Goreng
+2117,Nasi Padang
+2118,Ayam Goreng
+2119,Pizza
+2120,Burger
+2121,Nasi Goreng
+2122,Pizza
+2123,Ayam Goreng
+2124,Ayam Goreng
+2125,Nasi Padang
+2126,Rendang
+2127,Sate
+2128,Ayam Goreng
+2129,Rawon
+2130,Ikan Goreng
+2131,Ayam Goreng
+2132,Gado-Gado
+2133,Nasi Goreng
+2134,Gado-Gado
+2135,Rawon
+2136,Gado-Gado
+2137,Pizza
+2138,Soto
+2139,Soto
+2140,Nasi Goreng
+2141,Nasi Goreng
+2142,Nasi Padang
+2143,French Fries
+2144,Nasi Padang
+2145,Nasi Padang
+2146,Ayam Goreng
+2147,Mie Goreng
+2148,Burger
+2149,Rendang
+2150,Mie Goreng
+2151,French Fries
+2152,Soto
+2153,Burger
+2154,Sate
+2155,Rawon
+2156,French Fries
+2157,Rendang
+2158,Gado-Gado
+2159,Soto
+2160,Nasi Goreng
+2161,Mie Goreng
+2162,Ayam Goreng
+2163,French Fries
+2164,Nasi Padang
+2165,Ayam Goreng
+2166,Ayam Goreng
+2167,Gado-Gado
+2168,Rendang
+2169,Ikan Goreng
+2170,French Fries
+2171,Rawon
+2172,Mie Goreng
+2173,Soto
+2174,Soto
+2175,Ikan Goreng
+2176,Rendang
+2177,Nasi Goreng
+2178,Nasi Padang
+2179,Sate
+2180,Mie Goreng
+2181,Mie Goreng
+2182,Rawon
+2183,Nasi Goreng
+2184,French Fries
+2185,Gado-Gado
+2186,Soto
+2187,Soto
+2188,Sate
+2189,Gado-Gado
+2190,Soto
+2191,Rendang
+2192,Gado-Gado
+2193,Mie Goreng
+2194,Nasi Goreng
+2195,Rawon
+2196,Burger
+2197,Burger
+2198,Sate
+2199,Ikan Goreng
+2200,Ayam Goreng
+2201,Burger
+2202,Mie Goreng
+2203,Soto
+2204,Gado-Gado
+2205,Ikan Goreng
+2206,Rawon
+2207,Nasi Goreng
+2208,Mie Goreng
+2209,French Fries
+2210,Pizza
+2211,Ikan Goreng
+2212,Rawon
+2213,Rawon
+2214,Ayam Goreng
+2215,French Fries
+2216,Gado-Gado
+2217,Rawon
+2218,Rawon
+2219,Soto
+2220,Pizza
+2221,Ayam Goreng
+2222,Nasi Padang
+2223,Rawon
+2224,Rawon
+2225,Burger
+2226,Rendang
+2227,Rendang
+2228,Nasi Padang
+2229,Sate
+2230,Soto
+2231,Rendang
+2232,French Fries
+2233,Rendang
+2234,Burger
+2235,Nasi Goreng
+2236,Ayam Goreng
+2237,Nasi Goreng
+2238,Pizza
+2239,French Fries
+2240,Ayam Goreng
+2241,Sate
+2242,French Fries
+2243,Pizza
+2244,Nasi Goreng
+2245,French Fries
+2246,Sate
+2247,French Fries
+2248,Rawon
+2249,Gado-Gado
+2250,Nasi Goreng
+2251,Ikan Goreng
+2252,Sate
+2253,Rawon
+2254,Soto
+2255,Rawon
+2256,Burger
+2257,Ikan Goreng
+2258,Ayam Goreng
+2259,Sate
+2260,Ikan Goreng
+2261,Sate
+2262,Gado-Gado
+2263,Burger
+2264,Ayam Goreng
+2265,Nasi Padang
+2266,Soto
+2267,Ayam Goreng
+2268,Mie Goreng
+2269,Burger
+2270,Sate
+2271,Mie Goreng
+2272,Sate
+2273,Ayam Goreng
+2274,Gado-Gado
+2275,Mie Goreng
+2276,Rendang
+2277,Nasi Padang
+2278,Rendang
+2279,Rendang
+2280,Soto
+2281,Pizza
+2282,Ayam Goreng
+2283,Ikan Goreng
+2284,Nasi Goreng
+2285,Pizza
+2286,Gado-Gado
+2287,Ikan Goreng
+2288,Rendang
+2289,Rawon
+2290,Sate
+2291,Ayam Goreng
+2292,Rawon
+2293,French Fries
+2294,Burger
+2295,Nasi Padang
+2296,Nasi Padang
+2297,Nasi Goreng
+2298,Nasi Goreng
+2299,Soto
+2300,Nasi Goreng
+2301,French Fries
+2302,Nasi Goreng
+2303,Ikan Goreng
+2304,Soto
+2305,Gado-Gado
+2306,Gado-Gado
+2307,Mie Goreng
+2308,Mie Goreng
+2309,Gado-Gado
+2310,Rendang
+2311,Soto
+2312,Gado-Gado
+2313,Soto
+2314,Ikan Goreng
+2315,Ikan Goreng
+2316,Sate
+2317,Pizza
+2318,Mie Goreng
+2319,Burger
+2320,Pizza
+2321,Mie Goreng
+2322,Gado-Gado
+2323,Ayam Goreng
+2324,French Fries
+2325,Sate
+2326,Sate
+2327,Gado-Gado
+2328,Nasi Padang
+2329,Nasi Goreng
+2330,Gado-Gado
+2331,Nasi Padang
+2332,Rawon
+2333,Rendang
+2334,Mie Goreng
+2335,Rendang
+2336,Nasi Padang
+2337,Mie Goreng
+2338,Rawon
+2339,Nasi Goreng
+2340,Soto
+2341,Sate
+2342,Rawon
+2343,Nasi Padang
+2344,Pizza
+2345,Sate
+2346,Burger
+2347,Gado-Gado
+2348,French Fries
+2349,Sate
+2350,Pizza
+2351,Rawon
+2352,Mie Goreng
+2353,Ayam Goreng
+2354,Ikan Goreng
+2355,Soto
+2356,Nasi Goreng
+2357,Mie Goreng
+2358,Rawon
+2359,Nasi Goreng
+2360,Ayam Goreng
+2361,Mie Goreng
+2362,Nasi Padang
+2363,Ikan Goreng
+2364,Nasi Padang
+2365,Soto
+2366,Gado-Gado
+2367,Sate
+2368,Soto
+2369,Pizza
+2370,French Fries
+2371,Soto
+2372,Burger
+2373,Ayam Goreng
+2374,Ayam Goreng
+2375,French Fries
+2376,Nasi Goreng
+2377,Ayam Goreng
+2378,Mie Goreng
+2379,French Fries
+2380,Burger
+2381,Pizza
+2382,Nasi Goreng
+2383,Gado-Gado
+2384,French Fries
+2385,Nasi Goreng
+2386,Ikan Goreng
+2387,Burger
+2388,Gado-Gado
+2389,Pizza
+2390,Mie Goreng
+2391,Rawon
+2392,Rawon
+2393,Sate
+2394,Pizza
+2395,Mie Goreng
+2396,Nasi Goreng
+2397,French Fries
+2398,Ayam Goreng
+2399,Pizza
+2400,Gado-Gado
+2401,Burger
+2402,French Fries
+2403,Ayam Goreng
+2404,Nasi Padang
+2405,Pizza
+2406,Soto
+2407,Rawon
+2408,Nasi Padang
+2409,Ikan Goreng
+2410,Gado-Gado
+2411,Ikan Goreng
+2412,Sate
+2413,Pizza
+2414,Mie Goreng
+2415,Ayam Goreng
+2416,Nasi Padang
+2417,Burger
+2418,Soto
+2419,French Fries
+2420,Nasi Padang
+2421,Ayam Goreng
+2422,Rendang
+2423,Sate
+2424,Ikan Goreng
+2425,Pizza
+2426,Pizza
+2427,Rendang
+2428,Mie Goreng
+2429,Ayam Goreng
+2430,Nasi Goreng
+2431,Ikan Goreng
+2432,Nasi Goreng
+2433,Burger
+2434,Soto
+2435,Pizza
+2436,Nasi Goreng
+2437,Pizza
+2438,Ikan Goreng
+2439,Ayam Goreng
+2440,Gado-Gado
+2441,Ayam Goreng
+2442,Gado-Gado
+2443,Rendang
+2444,Rendang
+2445,Soto
+2446,Nasi Goreng
+2447,Soto
+2448,Ikan Goreng
+2449,Gado-Gado
+2450,Nasi Padang
+2451,Nasi Goreng
+2452,Soto
+2453,Ayam Goreng
+2454,Gado-Gado
+2455,Ayam Goreng
+2456,Rendang
+2457,Ayam Goreng
+2458,Rawon
+2459,Ikan Goreng
+2460,Nasi Padang
+2461,Rendang
+2462,Rawon
+2463,Burger
+2464,Nasi Padang
+2465,Ikan Goreng
+2466,French Fries
+2467,Nasi Padang
+2468,Ayam Goreng
+2469,Soto
+2470,Rendang
+2471,Burger
+2472,Burger
+2473,Ayam Goreng
+2474,Mie Goreng
+2475,Mie Goreng
+2476,Ayam Goreng
+2477,Nasi Goreng
+2478,Ayam Goreng
+2479,Mie Goreng
+2480,Ikan Goreng
+2481,Gado-Gado
+2482,Rendang
+2483,Ikan Goreng
+2484,French Fries
+2485,Soto
+2486,French Fries
+2487,Nasi Padang
+2488,French Fries
+2489,Ikan Goreng
+2490,Nasi Goreng
+2491,Burger
+2492,Sate
+2493,Rendang
+2494,Rendang
+2495,Soto
+2496,French Fries
+2497,Nasi Goreng
+2498,Ayam Goreng
+2499,Nasi Padang
+2500,French Fries
+2501,Rawon
+2502,Nasi Goreng
+2503,French Fries
+2504,French Fries
+2505,Rawon
+2506,Rendang
+2507,Pizza
+2508,Sate
+2509,Nasi Goreng
+2510,Nasi Padang
+2511,Burger
+2512,Gado-Gado
+2513,French Fries
+2514,Ayam Goreng
+2515,Nasi Padang
+2516,Nasi Padang
+2517,Pizza
+2518,Burger
+2519,Soto
+2520,French Fries
+2521,Mie Goreng
+2522,Ayam Goreng
+2523,Pizza
+2524,Ikan Goreng
+2525,Ikan Goreng
+2526,Soto
+2527,Rendang
+2528,Burger
+2529,Pizza
+2530,Ikan Goreng
+2531,Ayam Goreng
+2532,French Fries
+2533,Pizza
+2534,Soto
+2535,Rawon
+2536,Rendang
+2537,Ayam Goreng
+2538,Ayam Goreng
+2539,Rendang
+2540,Mie Goreng
+2541,Nasi Goreng
+2542,Nasi Padang
+2543,Nasi Goreng
+2544,Rawon
+2545,Nasi Padang
+2546,French Fries
+2547,Sate
+2548,Ayam Goreng
+2549,Burger
+2550,Gado-Gado
+2551,Rendang
+2552,Sate
+2553,Burger
+2554,Pizza
+2555,Gado-Gado
+2556,Mie Goreng
+2557,French Fries
+2558,Nasi Padang
+2559,Ayam Goreng
+2560,Ayam Goreng
+2561,Pizza
+2562,Rendang
+2563,Nasi Goreng
+2564,French Fries
+2565,Ayam Goreng
+2566,Burger
+2567,Soto
+2568,Nasi Goreng
+2569,Nasi Padang
+2570,Nasi Goreng
+2571,Rawon
+2572,Pizza
+2573,Rawon
+2574,Pizza
+2575,Rawon
+2576,Rendang
+2577,Pizza
+2578,Pizza
+2579,Rawon
+2580,Ayam Goreng
+2581,Soto
+2582,Rawon
+2583,Soto
+2584,Nasi Padang
+2585,Rawon
+2586,Gado-Gado
+2587,Sate
+2588,Ayam Goreng
+2589,Mie Goreng
+2590,French Fries
+2591,Soto
+2592,Gado-Gado
+2593,Sate
+2594,Burger
+2595,Gado-Gado
+2596,Pizza
+2597,French Fries
+2598,Gado-Gado
+2599,Burger
+2600,Gado-Gado
+2601,Nasi Goreng
+2602,Nasi Padang
+2603,Sate
+2604,Ikan Goreng
+2605,Rawon
+2606,Nasi Padang
+2607,Ayam Goreng
+2608,Soto
+2609,Ayam Goreng
+2610,Sate
+2611,Mie Goreng
+2612,Gado-Gado
+2613,Ayam Goreng
+2614,Rendang
+2615,Pizza
+2616,Gado-Gado
+2617,Pizza
+2618,Burger
+2619,Soto
+2620,Gado-Gado
+2621,Nasi Goreng
+2622,Gado-Gado
+2623,Soto
+2624,Rendang
+2625,Ikan Goreng
+2626,Ayam Goreng
+2627,Pizza
+2628,Ayam Goreng
+2629,Rendang
+2630,Mie Goreng
+2631,Nasi Padang
+2632,Mie Goreng
+2633,Nasi Padang
+2634,French Fries
+2635,Nasi Goreng
+2636,Ikan Goreng
+2637,Gado-Gado
+2638,Rawon
+2639,Rendang
+2640,Rawon
+2641,French Fries
+2642,Nasi Goreng
+2643,Ikan Goreng
+2644,Burger
+2645,French Fries
+2646,Sate
+2647,Ayam Goreng
+2648,Ayam Goreng
+2649,Pizza
+2650,Burger
+2651,Soto
+2652,Ayam Goreng
+2653,Sate
+2654,Nasi Padang
+2655,Nasi Goreng
+2656,Burger
+2657,Rawon
+2658,French Fries
+2659,Soto
+2660,Burger
+2661,Rendang
+2662,Soto
+2663,Nasi Goreng
+2664,Gado-Gado
+2665,Ayam Goreng
+2666,Sate
+2667,Burger
+2668,Sate
+2669,Mie Goreng
+2670,Burger
+2671,Ayam Goreng
+2672,Mie Goreng
+2673,Soto
+2674,Pizza
+2675,Nasi Padang
+2676,French Fries
+2677,Rawon
+2678,Ayam Goreng
+2679,Mie Goreng
+2680,Nasi Padang
+2681,Mie Goreng
+2682,Rendang
+2683,Ayam Goreng
+2684,Soto
+2685,Soto
+2686,Rawon
+2687,Mie Goreng
+2688,Mie Goreng
+2689,Nasi Goreng
+2690,Sate
+2691,Pizza
+2692,Rawon
+2693,French Fries
+2694,Pizza
+2695,Mie Goreng
+2696,Ikan Goreng
+2697,Nasi Goreng
+2698,Ayam Goreng
+2699,Gado-Gado
+2700,Rendang
+2701,Ikan Goreng
+2702,Sate
+2703,Ayam Goreng
+2704,Gado-Gado
+2705,Nasi Padang
+2706,Nasi Padang
+2707,Rendang
+2708,Mie Goreng
+2709,Nasi Padang
+2710,Ayam Goreng
+2711,Ikan Goreng
+2712,Rawon
+2713,Rawon
+2714,Rawon
+2715,Burger
+2716,Pizza
+2717,Ayam Goreng
+2718,Soto
+2719,Burger
+2720,Gado-Gado
+2721,Rendang
+2722,French Fries
+2723,Mie Goreng
+2724,Sate
+2725,French Fries
+2726,Ikan Goreng
+2727,Sate
+2728,Burger
+2729,French Fries
+2730,Nasi Padang
+2731,Rawon
+2732,Gado-Gado
+2733,Nasi Goreng
+2734,Burger
+2735,Ikan Goreng
+2736,French Fries
+2737,Nasi Padang
+2738,Ikan Goreng
+2739,Rendang
+2740,French Fries
+2741,Pizza
+2742,Nasi Goreng
+2743,Burger
+2744,Rawon
+2745,French Fries
+2746,Nasi Padang
+2747,Sate
+2748,Pizza
+2749,Burger
+2750,Sate
+2751,Rawon
+2752,Ayam Goreng
+2753,Gado-Gado
+2754,Rawon
+2755,Pizza
+2756,Ikan Goreng
+2757,Rawon
+2758,French Fries
+2759,French Fries
+2760,French Fries
+2761,Ikan Goreng
+2762,Mie Goreng
+2763,Burger
+2764,Nasi Padang
+2765,Soto
+2766,Nasi Goreng
+2767,Burger
+2768,Mie Goreng
+2769,Rendang
+2770,Burger
+2771,Burger
+2772,Rawon
+2773,Pizza
+2774,Sate
+2775,Pizza
+2776,Gado-Gado
+2777,Sate
+2778,Pizza
+2779,Nasi Padang
+2780,Mie Goreng
+2781,Nasi Goreng
+2782,Nasi Padang
+2783,Soto
+2784,Pizza
+2785,Pizza
+2786,Nasi Padang
+2787,Burger
+2788,Rendang
+2789,Soto
+2790,Rawon
+2791,Sate
+2792,Burger
+2793,Nasi Padang
+2794,French Fries
+2795,Nasi Goreng
+2796,Nasi Padang
+2797,Nasi Padang
+2798,Nasi Goreng
+2799,Mie Goreng
+2800,Rendang
+2801,Soto
+2802,Mie Goreng
+2803,Sate
+2804,Ayam Goreng
+2805,Ayam Goreng
+2806,Burger
+2807,Soto
+2808,Sate
+2809,Mie Goreng
+2810,Gado-Gado
+2811,Ayam Goreng
+2812,Ikan Goreng
+2813,Rawon
+2814,Ayam Goreng
+2815,Ikan Goreng
+2816,Gado-Gado
+2817,Rendang
+2818,Nasi Padang
+2819,Rawon
+2820,Gado-Gado
+2821,Nasi Padang
+2822,Nasi Goreng
+2823,Ikan Goreng
+2824,Nasi Goreng
+2825,Pizza
+2826,Nasi Goreng
+2827,Ikan Goreng
+2828,Nasi Padang
+2829,Ikan Goreng
+2830,Mie Goreng
+2831,French Fries
+2832,Pizza
+2833,Nasi Goreng
+2834,Rawon
+2835,Pizza
+2836,Rendang
+2837,Soto
+2838,Mie Goreng
+2839,Burger
+2840,Sate
+2841,Gado-Gado
+2842,Ikan Goreng
+2843,Burger
+2844,Pizza
+2845,Ikan Goreng
+2846,Nasi Padang
+2847,Ayam Goreng
+2848,Ikan Goreng
+2849,Ikan Goreng
+2850,French Fries
+2851,Ayam Goreng
+2852,Sate
+2853,Rawon
+2854,Rendang
+2855,Soto
+2856,Sate
+2857,Pizza
+2858,Gado-Gado
+2859,Rendang
+2860,Rendang
+2861,French Fries
+2862,Burger
+2863,Nasi Padang
+2864,Rendang
+2865,Nasi Padang
+2866,Rendang
+2867,Nasi Padang
+2868,Gado-Gado
+2869,Mie Goreng
+2870,Pizza
+2871,Rawon
+2872,Burger
+2873,Nasi Goreng
+2874,Gado-Gado
+2875,Mie Goreng
+2876,Gado-Gado
+2877,Burger
+2878,Sate
+2879,Mie Goreng
+2880,Burger
+2881,Pizza
+2882,Ayam Goreng
+2883,Nasi Padang
+2884,Mie Goreng
+2885,Rendang
+2886,French Fries
+2887,Pizza
+2888,Mie Goreng
+2889,Nasi Padang
+2890,Soto
+2891,Soto
+2892,Nasi Goreng
+2893,Ayam Goreng
+2894,Ayam Goreng
+2895,Gado-Gado
+2896,French Fries
+2897,Pizza
+2898,Mie Goreng
+2899,Burger
+2900,Rawon
+2901,French Fries
+2902,Sate
+2903,Nasi Goreng
+2904,Nasi Goreng
+2905,Sate
+2906,Ikan Goreng
+2907,Nasi Goreng
+2908,Sate
+2909,Rawon
+2910,Nasi Goreng
+2911,Sate
+2912,Rawon
+2913,Rendang
+2914,Soto
+2915,Burger
+2916,Rawon
+2917,Nasi Goreng
+2918,Sate
+2919,Pizza
+2920,Ayam Goreng
+2921,Rendang
+2922,Burger
+2923,Sate
+2924,Gado-Gado
+2925,Ikan Goreng
+2926,Ayam Goreng
+2927,Gado-Gado
+2928,Soto
+2929,Pizza
+2930,Ayam Goreng
+2931,Soto
+2932,Pizza
+2933,Gado-Gado
+2934,Mie Goreng
+2935,Rawon
+2936,Rendang
+2937,French Fries
+2938,Nasi Goreng
+2939,French Fries
+2940,Nasi Padang
+2941,Burger
+2942,Sate
+2943,Ayam Goreng
+2944,Rendang
+2945,Ayam Goreng
+2946,Sate
+2947,Nasi Goreng
+2948,Ayam Goreng
+2949,Nasi Padang
+2950,Pizza
+2951,Nasi Padang
+2952,French Fries
+2953,Soto
+2954,Nasi Padang
+2955,Nasi Padang
+2956,Rawon
+2957,Nasi Goreng
+2958,Burger
+2959,Rawon
+2960,Ikan Goreng
+2961,Burger
+2962,Nasi Goreng
+2963,Ikan Goreng
+2964,Ayam Goreng
+2965,Burger
+2966,Pizza
+2967,Pizza
+2968,Nasi Padang
+2969,Soto
+2970,Ayam Goreng
+2971,Rendang
+2972,Mie Goreng
+2973,Ikan Goreng
+2974,Gado-Gado
+2975,Nasi Goreng
+2976,Pizza
+2977,French Fries
+2978,Mie Goreng
+2979,Burger
+2980,Soto
+2981,Rawon
+2982,Nasi Padang
+2983,Mie Goreng
+2984,Gado-Gado
+2985,Soto
+2986,Rawon
+2987,Mie Goreng
+2988,Nasi Padang
+2989,Rawon
+2990,Mie Goreng
+2991,Nasi Padang
+2992,Nasi Padang
+2993,Nasi Padang
+2994,Nasi Goreng
+2995,Rawon
+2996,Rawon
+2997,Nasi Padang
+2998,Rendang
+2999,Nasi Padang
+3000,Rawon
+3001,Soto
+3002,French Fries
+3003,Soto
+3004,Soto
+3005,Mie Goreng
+3006,Rendang
+3007,Soto
+3008,Gado-Gado
+3009,French Fries
+3010,Burger
+3011,Rawon
+3012,Burger
+3013,Sate
+3014,Ayam Goreng
+3015,Gado-Gado
+3016,Sate
+3017,Nasi Padang
+3018,Ikan Goreng
+3019,Nasi Padang
+3020,Gado-Gado
+3021,Mie Goreng
+3022,Rendang
+3023,Sate
+3024,Gado-Gado
+3025,Nasi Padang
+3026,French Fries
+3027,Burger
+3028,Sate
+3029,Rawon
+3030,Pizza
+3031,Gado-Gado
+3032,Mie Goreng
+3033,Sate
+3034,Rawon
+3035,Gado-Gado
+3036,Soto
+3037,Nasi Padang
+3038,Rawon
+3039,Ayam Goreng
+3040,Nasi Padang
+3041,Soto
+3042,Ayam Goreng
+3043,French Fries
+3044,Nasi Padang
+3045,Gado-Gado
+3046,Nasi Padang
+3047,French Fries
+3048,Pizza
+3049,Mie Goreng
+3050,Sate
+3051,Nasi Padang
+3052,Burger
+3053,Rendang
+3054,Ikan Goreng
+3055,Burger
+3056,Ayam Goreng
+3057,Pizza
+3058,Sate
+3059,Rendang
+3060,Ikan Goreng
+3061,Sate
+3062,Ayam Goreng
+3063,Burger
+3064,Rawon
+3065,Sate
+3066,Pizza
+3067,Nasi Goreng
+3068,Soto
+3069,Rawon
+3070,Nasi Goreng
+3071,Soto
+3072,Nasi Padang
+3073,Pizza
+3074,Sate
+3075,Pizza
+3076,Mie Goreng
+3077,Rawon
+3078,Nasi Padang
+3079,Mie Goreng
+3080,Sate
+3081,Gado-Gado
+3082,Gado-Gado
+3083,French Fries
+3084,Nasi Padang
+3085,Burger
+3086,Gado-Gado
+3087,Sate
+3088,Ayam Goreng
+3089,Nasi Padang
+3090,Soto
+3091,Ikan Goreng
+3092,Mie Goreng
+3093,Sate
+3094,Nasi Padang
+3095,Nasi Padang
+3096,Rendang
+3097,Nasi Goreng
+3098,Burger
+3099,French Fries
+3100,Nasi Goreng
+3101,Burger
+3102,Rawon
+3103,French Fries
+3104,French Fries
+3105,Ayam Goreng
+3106,Ikan Goreng
+3107,Burger
+3108,Soto
+3109,French Fries
+3110,Ikan Goreng
+3111,Sate
+3112,Nasi Padang
+3113,Nasi Padang
+3114,Mie Goreng
+3115,Ikan Goreng
+3116,Rendang
+3117,Nasi Padang
+3118,Soto
+3119,Nasi Padang
+3120,Sate
+3121,Mie Goreng
+3122,Soto
+3123,Pizza
+3124,Ayam Goreng
+3125,Soto
+3126,Gado-Gado
+3127,Ayam Goreng
+3128,Burger
+3129,Nasi Padang
+3130,Gado-Gado
+3131,Ikan Goreng
+3132,Rendang
+3133,Nasi Goreng
+3134,Sate
+3135,Mie Goreng
+3136,French Fries
+3137,French Fries
+3138,Pizza
+3139,Mie Goreng
+3140,Burger
+3141,Soto
+3142,Rendang
+3143,Gado-Gado
+3144,French Fries
+3145,Burger
+3146,Ayam Goreng
+3147,Ayam Goreng
+3148,Sate
+3149,Ayam Goreng
+3150,Rendang
+3151,Rendang
+3152,Nasi Padang
+3153,French Fries
+3154,Mie Goreng
+3155,Rawon
+3156,Rendang
+3157,Burger
+3158,Pizza
+3159,Mie Goreng
+3160,Ikan Goreng
+3161,French Fries
+3162,Ikan Goreng
+3163,Nasi Goreng
+3164,Ayam Goreng
+3165,Gado-Gado
+3166,Nasi Goreng
+3167,Nasi Goreng
+3168,Nasi Goreng
+3169,Sate
+3170,Nasi Goreng
+3171,Sate
+3172,Rawon
+3173,Sate
+3174,Ayam Goreng
+3175,Burger
+3176,Nasi Goreng
+3177,French Fries
+3178,Pizza
+3179,Rendang
+3180,Nasi Padang
+3181,Ikan Goreng
+3182,Pizza
+3183,Nasi Goreng
+3184,Ikan Goreng
+3185,Ayam Goreng
+3186,Rawon
+3187,Nasi Padang
+3188,Pizza
+3189,Nasi Padang
+3190,Sate
+3191,Mie Goreng
+3192,Rendang
+3193,Sate
+3194,Ikan Goreng
+3195,Rendang
+3196,Ikan Goreng
+3197,Soto
+3198,Ikan Goreng
+3199,Nasi Padang
+3200,Pizza
+3201,Nasi Goreng
+3202,Rendang
+3203,Nasi Padang
+3204,Sate
+3205,Ikan Goreng
+3206,Mie Goreng
+3207,Rendang
+3208,Rawon
+3209,Soto
+3210,Rendang
+3211,Sate
+3212,French Fries
+3213,French Fries
+3214,Nasi Padang
+3215,Rawon
+3216,Nasi Padang
+3217,Nasi Goreng
+3218,Sate
+3219,French Fries
+3220,French Fries
+3221,Nasi Padang
+3222,Rendang
+3223,Sate
+3224,Rawon
+3225,French Fries
+3226,Sate
+3227,Nasi Goreng
+3228,Soto
+3229,Burger
+3230,Mie Goreng
+3231,Burger
+3232,Soto
+3233,Pizza
+3234,Ikan Goreng
+3235,Mie Goreng
+3236,Nasi Padang
+3237,Gado-Gado
+3238,Rawon
+3239,French Fries
+3240,Rendang
+3241,Gado-Gado
+3242,Ayam Goreng
+3243,Rawon
+3244,Burger
+3245,French Fries
+3246,Pizza
+3247,French Fries
+3248,Rendang
+3249,Gado-Gado
+3250,Mie Goreng
+3251,Ikan Goreng
+3252,Burger
+3253,Ikan Goreng
+3254,French Fries
+3255,Soto
+3256,Rawon
+3257,Nasi Padang
+3258,French Fries
+3259,Rawon
+3260,Rawon
+3261,Soto
+3262,Burger
+3263,Nasi Goreng
+3264,Pizza
+3265,Rawon
+3266,Rawon
+3267,Gado-Gado
+3268,Soto
+3269,Rendang
+3270,Rendang
+3271,Soto
+3272,French Fries
+3273,Pizza
+3274,Mie Goreng
+3275,Rawon
+3276,Burger
+3277,Gado-Gado
+3278,Rendang
+3279,Burger
+3280,Soto
+3281,Burger
+3282,Ikan Goreng
+3283,Ikan Goreng
+3284,Sate
+3285,Mie Goreng
+3286,Nasi Goreng
+3287,Ikan Goreng
+3288,Ikan Goreng
+3289,Nasi Goreng
+3290,Sate
+3291,Ikan Goreng
+3292,Sate
+3293,Nasi Goreng
+3294,Ikan Goreng
+3295,Nasi Padang
+3296,Burger
+3297,Mie Goreng
+3298,Gado-Gado
+3299,French Fries
+3300,Gado-Gado
+3301,Sate
+3302,Sate
+3303,French Fries
+3304,Soto
+3305,Burger
+3306,Mie Goreng
+3307,Rendang
+3308,Soto
+3309,Ikan Goreng
+3310,Sate
+3311,Soto
+3312,Burger
+3313,Burger
+3314,Pizza
+3315,French Fries
+3316,Gado-Gado
+3317,Gado-Gado
+3318,Rawon
+3319,Nasi Padang
+3320,Sate
+3321,Pizza
+3322,Gado-Gado
+3323,Gado-Gado
+3324,Rawon
+3325,Mie Goreng
+3326,Rendang
+3327,Gado-Gado
+3328,French Fries
+3329,Rawon
+3330,Mie Goreng
+3331,Gado-Gado
+3332,Burger
+3333,Rendang
+3334,Burger
+3335,Sate
+3336,Nasi Goreng
+3337,Gado-Gado
+3338,Gado-Gado
+3339,Rendang
+3340,French Fries
+3341,Soto
+3342,Soto
+3343,Rawon
+3344,Nasi Goreng
+3345,Rawon
+3346,Nasi Padang
+3347,Sate
+3348,Rendang
+3349,Rendang
+3350,Rendang
+3351,Nasi Goreng
+3352,Rendang
+3353,Nasi Goreng
+3354,French Fries
+3355,Burger
+3356,Nasi Padang
+3357,Nasi Padang
+3358,Rawon
+3359,French Fries
+3360,Soto
+3361,Nasi Goreng
+3362,Gado-Gado
+3363,Soto
+3364,Nasi Padang
+3365,Mie Goreng
+3366,Rendang
+3367,Ayam Goreng
+3368,French Fries
+3369,Rendang
+3370,Gado-Gado
+3371,Sate
+3372,Nasi Padang
+3373,Soto
+3374,Pizza
+3375,Rawon
+3376,Pizza
+3377,Nasi Goreng
+3378,Nasi Goreng
+3379,Pizza
+3380,Ikan Goreng
+3381,Ayam Goreng
+3382,Pizza
+3383,Nasi Goreng
+3384,Nasi Goreng
+3385,Burger
+3386,Sate
+3387,Gado-Gado
+3388,French Fries
+3389,Sate
+3390,Pizza
+3391,Mie Goreng
+3392,Mie Goreng
+3393,Soto
+3394,Ayam Goreng
+3395,Gado-Gado
+3396,Pizza
+3397,Pizza
+3398,Burger
+3399,Rawon
+3400,Nasi Padang
+3401,Ikan Goreng
+3402,Gado-Gado
+3403,Soto
+3404,Pizza
+3405,Rawon
+3406,Pizza
+3407,Nasi Padang
+3408,Rawon
+3409,Burger
+3410,Ayam Goreng
+3411,Rawon
+3412,Nasi Padang
+3413,Rawon
+3414,French Fries
+3415,Nasi Goreng
+3416,French Fries
+3417,Rendang
+3418,Rendang
+3419,Rawon
+3420,Gado-Gado
+3421,Sate
+3422,Mie Goreng
+3423,Mie Goreng
+3424,Ikan Goreng
+3425,Sate
+3426,Burger
+3427,Mie Goreng
+3428,Rawon
+3429,Ayam Goreng
+3430,Nasi Goreng
+3431,Ayam Goreng
+3432,Gado-Gado
+3433,Burger
+3434,Rawon
+3435,Soto
+3436,Sate
+3437,Soto
+3438,Rawon
+3439,Nasi Padang
+3440,Rendang
+3441,Nasi Goreng
+3442,Gado-Gado
+3443,French Fries
+3444,Burger
+3445,Pizza
+3446,Rawon
+3447,Rawon
+3448,Ayam Goreng
+3449,French Fries
+3450,Burger
+3451,Gado-Gado
+3452,Rawon
+3453,Rawon
+3454,French Fries
+3455,Pizza
+3456,Nasi Padang
+3457,Burger
+3458,Ikan Goreng
+3459,Sate
+3460,French Fries
+3461,Rawon
+3462,Nasi Goreng
+3463,Gado-Gado
+3464,Sate
+3465,Ayam Goreng
+3466,Ayam Goreng
+3467,Rawon
+3468,Soto
+3469,Nasi Goreng
+3470,Gado-Gado
+3471,Nasi Padang
+3472,Rendang
+3473,Ayam Goreng
+3474,Burger
+3475,Rendang
+3476,Burger
+3477,Gado-Gado
+3478,Sate
+3479,Mie Goreng
+3480,Nasi Padang
+3481,French Fries
+3482,Sate
+3483,Pizza
+3484,Mie Goreng
+3485,Sate
+3486,French Fries
+3487,Soto
+3488,Nasi Goreng
+3489,Nasi Padang
+3490,Rendang
+3491,Soto
+3492,Pizza
+3493,Soto
+3494,Pizza
+3495,Sate
+3496,Mie Goreng
+3497,Soto
+3498,Rendang
+3499,Ikan Goreng
+3500,Rendang
+3501,Pizza
+3502,Mie Goreng
+3503,Pizza
+3504,Burger
+3505,Pizza
+3506,Ikan Goreng
+3507,Pizza
+3508,Ikan Goreng
+3509,Rawon
+3510,Burger
+3511,Rendang
+3512,French Fries
+3513,Mie Goreng
+3514,Soto
+3515,Ayam Goreng
+3516,Mie Goreng
+3517,Mie Goreng
+3518,Ayam Goreng
+3519,Rendang
+3520,Rendang
+3521,Sate
+3522,Rendang
+3523,Ayam Goreng
+3524,Mie Goreng
+3525,Rendang
+3526,Nasi Padang
+3527,Gado-Gado
+3528,Mie Goreng
+3529,Nasi Goreng
+3530,Pizza
+3531,Sate
+3532,Gado-Gado
+3533,Mie Goreng
+3534,Ayam Goreng
+3535,Ikan Goreng
+3536,Gado-Gado
+3537,Gado-Gado
+3538,Ikan Goreng
+3539,French Fries
+3540,Rendang
+3541,Pizza
+3542,Ikan Goreng
+3543,Sate
+3544,Mie Goreng
+3545,French Fries
+3546,Nasi Padang
+3547,Pizza
+3548,Nasi Goreng
+3549,Rawon
+3550,Rendang
+3551,Ayam Goreng
+3552,Ikan Goreng
+3553,Ayam Goreng
+3554,Ikan Goreng
+3555,Sate
+3556,Sate
+3557,Ayam Goreng
+3558,Sate
+3559,Ikan Goreng
+3560,Nasi Padang
+3561,Nasi Goreng
+3562,Nasi Goreng
+3563,Rawon
+3564,Rendang
+3565,Nasi Goreng
+3566,Ayam Goreng
+3567,Soto
+3568,Nasi Padang
+3569,Soto
+3570,Soto
+3571,Burger
+3572,Gado-Gado
+3573,Nasi Padang
+3574,Nasi Goreng
+3575,Nasi Goreng
+3576,Ikan Goreng
+3577,Soto
+3578,Soto
+3579,Burger
+3580,Burger
+3581,Burger
+3582,Soto
+3583,Rawon
+3584,Ikan Goreng
+3585,Pizza
+3586,French Fries
+3587,Mie Goreng
+3588,Rendang
+3589,Nasi Padang
+3590,Sate
+3591,Mie Goreng
+3592,Rawon
+3593,Rendang
+3594,Soto
+3595,Burger
+3596,Ikan Goreng
+3597,Gado-Gado
+3598,Gado-Gado
+3599,French Fries
+3600,Rendang
+3601,Rawon
+3602,Ayam Goreng
+3603,Burger
+3604,Sate
+3605,Ikan Goreng
+3606,Nasi Goreng
+3607,Sate
+3608,Sate
+3609,Sate
+3610,Mie Goreng
+3611,Pizza
+3612,Ayam Goreng
+3613,Nasi Goreng
+3614,Ikan Goreng
+3615,Nasi Goreng
+3616,Pizza
+3617,Sate
+3618,Soto
+3619,Burger
+3620,Nasi Padang
+3621,Sate
+3622,Nasi Padang
+3623,Nasi Goreng
+3624,French Fries
+3625,Gado-Gado
+3626,Ayam Goreng
+3627,Nasi Padang
+3628,Gado-Gado
+3629,Ikan Goreng
+3630,Ayam Goreng
+3631,Ikan Goreng
+3632,Ikan Goreng
+3633,Nasi Padang
+3634,Pizza
+3635,Gado-Gado
+3636,Rawon
+3637,Sate
+3638,Soto
+3639,Pizza
+3640,Ikan Goreng
+3641,Pizza
+3642,Gado-Gado
+3643,Burger
+3644,Mie Goreng
+3645,Mie Goreng
+3646,Burger
+3647,Soto
+3648,Soto
+3649,Sate
+3650,Rendang
+3651,Rendang
+3652,Soto
+3653,Soto
+3654,Pizza
+3655,Burger
+3656,French Fries
+3657,Nasi Goreng
+3658,Sate
+3659,Rendang
+3660,Nasi Padang
+3661,Burger
+3662,French Fries
+3663,Nasi Padang
+3664,Nasi Padang
+3665,Gado-Gado
+3666,French Fries
+3667,Rendang
+3668,Soto
+3669,Rendang
+3670,Mie Goreng
+3671,Rawon
+3672,Gado-Gado
+3673,Pizza
+3674,Burger
+3675,Burger
+3676,Mie Goreng
+3677,Rendang
+3678,Rawon
+3679,Pizza
+3680,Mie Goreng
+3681,Sate
+3682,Pizza
+3683,Burger
+3684,French Fries
+3685,Gado-Gado
+3686,Soto
+3687,Rendang
+3688,Rawon
+3689,Sate
+3690,Nasi Padang
+3691,Soto
+3692,Rendang
+3693,Mie Goreng
+3694,Mie Goreng
+3695,Ikan Goreng
+3696,Rendang
+3697,Pizza
+3698,Ayam Goreng
+3699,Mie Goreng
+3700,French Fries
+3701,Gado-Gado
+3702,French Fries
+3703,Pizza
+3704,Nasi Padang
+3705,Nasi Padang
+3706,Burger
+3707,Pizza
+3708,Nasi Goreng
+3709,Nasi Goreng
+3710,Ayam Goreng
+3711,Ikan Goreng
+3712,Gado-Gado
+3713,Gado-Gado
+3714,Nasi Goreng
+3715,Rawon
+3716,Sate
+3717,Gado-Gado
+3718,Rendang
+3719,Rawon
+3720,Nasi Padang
+3721,Mie Goreng
+3722,Sate
+3723,Soto
+3724,Gado-Gado
+3725,Rawon
+3726,Sate
+3727,Rendang
+3728,Ikan Goreng
+3729,Pizza
+3730,Mie Goreng
+3731,Ayam Goreng
+3732,Nasi Goreng
+3733,Pizza
+3734,Burger
+3735,Pizza
+3736,Gado-Gado
+3737,Ikan Goreng
+3738,Ikan Goreng
+3739,Ikan Goreng
+3740,Rendang
+3741,Rawon
+3742,Soto
+3743,Soto
+3744,Rawon
+3745,Pizza
+3746,Sate
+3747,Ikan Goreng
+3748,Gado-Gado
+3749,Ikan Goreng
+3750,Nasi Goreng
+3751,Mie Goreng
+3752,Ikan Goreng
+3753,Mie Goreng
+3754,Nasi Goreng
+3755,Soto
+3756,Mie Goreng
+3757,Rendang
+3758,Ayam Goreng
+3759,Ikan Goreng
+3760,French Fries
+3761,Mie Goreng
+3762,Nasi Goreng
+3763,Soto
+3764,Rawon
+3765,Sate
+3766,Mie Goreng
+3767,Rendang
+3768,Rawon
+3769,Soto
+3770,Pizza
+3771,Gado-Gado
+3772,Burger
+3773,Burger
+3774,Burger
+3775,Ikan Goreng
+3776,Mie Goreng
+3777,Ayam Goreng
+3778,Ayam Goreng
+3779,Nasi Goreng
+3780,Nasi Padang
+3781,French Fries
+3782,Pizza
+3783,Rawon
+3784,Rawon
+3785,Burger
+3786,Rawon
+3787,Nasi Padang
+3788,Ikan Goreng
+3789,Rendang
+3790,Ayam Goreng
+3791,Pizza
+3792,Ayam Goreng
+3793,Nasi Goreng
+3794,French Fries
+3795,Gado-Gado
+3796,Ikan Goreng
+3797,Soto
+3798,Nasi Goreng
+3799,French Fries
+3800,French Fries
+3801,Rawon
+3802,Gado-Gado
+3803,Rendang
+3804,Sate
+3805,Pizza
+3806,Ikan Goreng
+3807,Nasi Goreng
+3808,Nasi Padang
+3809,Rendang
+3810,Soto
+3811,Rendang
+3812,Burger
+3813,French Fries
+3814,Ayam Goreng
+3815,Burger
+3816,Ikan Goreng
+3817,Ayam Goreng
+3818,Ayam Goreng
+3819,Ayam Goreng
+3820,Ikan Goreng
+3821,Ikan Goreng
+3822,Mie Goreng
+3823,Soto
+3824,Mie Goreng
+3825,Ikan Goreng
+3826,Rawon
+3827,Rawon
+3828,Nasi Padang
+3829,Soto
+3830,Soto
+3831,Nasi Goreng
+3832,Burger
+3833,Rawon
+3834,Ikan Goreng
+3835,Mie Goreng
+3836,Mie Goreng
+3837,Nasi Padang
+3838,Gado-Gado
+3839,French Fries
+3840,Rawon
+3841,French Fries
+3842,Soto
+3843,Burger
+3844,Sate
+3845,Nasi Goreng
+3846,Rendang
+3847,Nasi Goreng
+3848,Gado-Gado
+3849,Sate
+3850,Sate
+3851,Sate
+3852,Sate
+3853,Ikan Goreng
+3854,Gado-Gado
+3855,Nasi Goreng
+3856,Ayam Goreng
+3857,Ayam Goreng
+3858,Ikan Goreng
+3859,Ikan Goreng
+3860,French Fries
+3861,Ayam Goreng
+3862,Rawon
+3863,Ikan Goreng
+3864,Sate
+3865,Gado-Gado
+3866,Ikan Goreng
+3867,Mie Goreng
+3868,French Fries
+3869,Burger
+3870,Soto
+3871,French Fries
+3872,Rawon
+3873,Ayam Goreng
+3874,French Fries
+3875,Sate
+3876,Ikan Goreng
+3877,Rawon
+3878,Mie Goreng
+3879,Mie Goreng
+3880,Rendang
+3881,Ikan Goreng
+3882,Gado-Gado
+3883,Rendang
+3884,Soto
+3885,Gado-Gado
+3886,Ayam Goreng
+3887,Nasi Padang
+3888,Rendang
+3889,Ikan Goreng
+3890,Pizza
+3891,Burger
+3892,Nasi Goreng
+3893,Rendang
+3894,Gado-Gado
+3895,Nasi Padang
+3896,Soto
+3897,Burger
+3898,Nasi Goreng
+3899,Ayam Goreng
+3900,Nasi Goreng
+3901,Ikan Goreng
+3902,Ayam Goreng
+3903,Burger
+3904,Rawon
+3905,Soto
+3906,Soto
+3907,Nasi Goreng
+3908,Nasi Goreng
+3909,Nasi Goreng
+3910,Gado-Gado
+3911,Rawon
+3912,Gado-Gado
+3913,Rendang
+3914,Nasi Padang
+3915,Rendang
+3916,Rendang
+3917,Pizza
+3918,Sate
+3919,Ayam Goreng
+3920,Rendang
+3921,Ikan Goreng
+3922,Burger
+3923,Nasi Goreng
+3924,Pizza
+3925,Rawon
+3926,Rendang
+3927,Burger
+3928,Soto
+3929,Sate
+3930,Ikan Goreng
+3931,Burger
+3932,Gado-Gado
+3933,Rendang
+3934,Burger
+3935,Mie Goreng
+3936,Ikan Goreng
+3937,Gado-Gado
+3938,Mie Goreng
+3939,Ikan Goreng
+3940,French Fries
+3941,Mie Goreng
+3942,Nasi Goreng
+3943,French Fries
+3944,Rendang
+3945,Rendang
+3946,Ayam Goreng
+3947,Nasi Goreng
+3948,Burger
+3949,Rawon
+3950,Soto
+3951,Nasi Goreng
+3952,Rendang
+3953,Gado-Gado
+3954,French Fries
+3955,Burger
+3956,Sate
+3957,Burger
+3958,French Fries
+3959,Ikan Goreng
+3960,French Fries
+3961,Gado-Gado
+3962,Pizza
+3963,Mie Goreng
+3964,Nasi Padang
+3965,Burger
+3966,French Fries
+3967,Mie Goreng
+3968,Sate
+3969,Rawon
+3970,Sate
+3971,Ikan Goreng
+3972,Burger
+3973,Ikan Goreng
+3974,Burger
+3975,Ayam Goreng
+3976,Gado-Gado
+3977,Pizza
+3978,Rendang
+3979,Mie Goreng
+3980,Rawon
+3981,Rendang
+3982,Soto
+3983,Nasi Goreng
+3984,Rawon
+3985,Rawon
+3986,Burger
+3987,Burger
+3988,Ayam Goreng
+3989,Rawon
+3990,Nasi Padang
+3991,Rawon
+3992,Ikan Goreng
+3993,Burger
+3994,Nasi Padang
+3995,Nasi Goreng
+3996,French Fries
+3997,Rawon
+3998,Mie Goreng
+3999,Burger
+4000,Nasi Goreng
+4001,Burger
+4002,Soto
+4003,Nasi Padang
+4004,Rawon
+4005,Mie Goreng
+4006,Sate
+4007,Pizza
+4008,Ayam Goreng
+4009,Ayam Goreng
+4010,French Fries
+4011,Rendang
+4012,Nasi Goreng
+4013,Pizza
+4014,Rawon
+4015,Pizza
+4016,Ikan Goreng
+4017,Rendang
+4018,Gado-Gado
+4019,French Fries
+4020,Burger
+4021,Ayam Goreng
+4022,Nasi Goreng
+4023,French Fries
+4024,Rendang
+4025,Rendang
+4026,French Fries
+4027,Nasi Padang
+4028,Rawon
+4029,Mie Goreng
+4030,Ikan Goreng
+4031,Rawon
+4032,Nasi Padang
+4033,Soto
+4034,Burger
+4035,Mie Goreng
+4036,Nasi Goreng
+4037,Ikan Goreng
+4038,Gado-Gado
+4039,Ayam Goreng
+4040,Rendang
+4041,Nasi Goreng
+4042,Sate
+4043,Rendang
+4044,Ayam Goreng
+4045,Burger
+4046,Burger
+4047,Gado-Gado
+4048,Mie Goreng
+4049,French Fries
+4050,Burger
+4051,Sate
+4052,Ayam Goreng
+4053,Ikan Goreng
+4054,Ikan Goreng
+4055,Rendang
+4056,Sate
+4057,Nasi Padang
+4058,Mie Goreng
+4059,Mie Goreng
+4060,Rendang
+4061,Sate
+4062,Mie Goreng
+4063,Rawon
+4064,Rawon
+4065,Nasi Goreng
+4066,Ayam Goreng
+4067,Ayam Goreng
+4068,Burger
+4069,Mie Goreng
+4070,Sate
+4071,Sate
+4072,Ikan Goreng
+4073,Ayam Goreng
+4074,Gado-Gado
+4075,Sate
+4076,Ikan Goreng
+4077,Gado-Gado
+4078,Sate
+4079,Gado-Gado
+4080,French Fries
+4081,Soto
+4082,French Fries
+4083,Pizza
+4084,Ikan Goreng
+4085,Rawon
+4086,Burger
+4087,Nasi Padang
+4088,Pizza
+4089,Rendang
+4090,Burger
+4091,Gado-Gado
+4092,Nasi Padang
+4093,Mie Goreng
+4094,Sate
+4095,Nasi Padang
+4096,Sate
+4097,Soto
+4098,French Fries
+4099,Ayam Goreng
+4100,Sate
+4101,French Fries
+4102,Rendang
+4103,French Fries
+4104,Rawon
+4105,Mie Goreng
+4106,Sate
+4107,Nasi Goreng
+4108,Sate
+4109,Mie Goreng
+4110,Soto
+4111,Nasi Goreng
+4112,Ikan Goreng
+4113,Rendang
+4114,Burger
+4115,Ayam Goreng
+4116,Sate
+4117,Ayam Goreng
+4118,Pizza
+4119,Ikan Goreng
+4120,Nasi Padang
+4121,Rendang
+4122,Pizza
+4123,Mie Goreng
+4124,Sate
+4125,French Fries
+4126,Sate
+4127,Ayam Goreng
+4128,Nasi Goreng
+4129,Sate
+4130,Nasi Goreng
+4131,Soto
+4132,Ikan Goreng
+4133,Soto
+4134,Nasi Padang
+4135,Soto
+4136,Gado-Gado
+4137,Sate
+4138,Burger
+4139,Gado-Gado
+4140,Nasi Padang
+4141,Mie Goreng
+4142,Sate
+4143,Rawon
+4144,Ikan Goreng
+4145,Ayam Goreng
+4146,Nasi Goreng
+4147,Sate
+4148,French Fries
+4149,Sate
+4150,Nasi Goreng
+4151,French Fries
+4152,Soto
+4153,French Fries
+4154,Sate
+4155,Nasi Goreng
+4156,Burger
+4157,Burger
+4158,Sate
+4159,Nasi Goreng
+4160,Burger
+4161,Burger
+4162,Rawon
+4163,Rendang
+4164,Nasi Goreng
+4165,Rawon
+4166,French Fries
+4167,Nasi Goreng
+4168,Rendang
+4169,Mie Goreng
+4170,Rendang
+4171,Rawon
+4172,Nasi Padang
+4173,Ikan Goreng
+4174,Burger
+4175,Burger
+4176,Soto
+4177,Pizza
+4178,Gado-Gado
+4179,Nasi Padang
+4180,Pizza
+4181,Nasi Padang
+4182,Ikan Goreng
+4183,Sate
+4184,Nasi Goreng
+4185,Sate
+4186,Mie Goreng
+4187,Pizza
+4188,Nasi Padang
+4189,Sate
+4190,Pizza
+4191,Ayam Goreng
+4192,Nasi Goreng
+4193,Nasi Padang
+4194,Burger
+4195,Ikan Goreng
+4196,Ikan Goreng
+4197,Rawon
+4198,Sate
+4199,Rendang
+4200,Nasi Padang
+4201,Mie Goreng
+4202,Burger
+4203,Soto
+4204,Rendang
+4205,Nasi Goreng
+4206,Nasi Goreng
+4207,Ayam Goreng
+4208,Soto
+4209,Gado-Gado
+4210,Nasi Goreng
+4211,Burger
+4212,Gado-Gado
+4213,Gado-Gado
+4214,Soto
+4215,French Fries
+4216,Ayam Goreng
+4217,Burger
+4218,Sate
+4219,Mie Goreng
+4220,Pizza
+4221,Nasi Goreng
+4222,Pizza
+4223,Nasi Padang
+4224,Ayam Goreng
+4225,Ayam Goreng
+4226,French Fries
+4227,Rawon
+4228,Soto
+4229,Nasi Padang
+4230,Gado-Gado
+4231,Soto
+4232,Ayam Goreng
+4233,Gado-Gado
+4234,Sate
+4235,Soto
+4236,Nasi Padang
+4237,French Fries
+4238,Ayam Goreng
+4239,Sate
+4240,Soto
+4241,Mie Goreng
+4242,Ayam Goreng
+4243,French Fries
+4244,Nasi Goreng
+4245,Rawon
+4246,French Fries
+4247,Ayam Goreng
+4248,Ayam Goreng
+4249,Ayam Goreng
+4250,Nasi Goreng
+4251,Ayam Goreng
+4252,Gado-Gado
+4253,Mie Goreng
+4254,Soto
+4255,Ikan Goreng
+4256,Soto
+4257,Mie Goreng
+4258,Nasi Padang
+4259,Soto
+4260,Gado-Gado
+4261,Nasi Padang
+4262,Burger
+4263,Gado-Gado
+4264,Nasi Goreng
+4265,Rawon
+4266,Pizza
+4267,Mie Goreng
+4268,Mie Goreng
+4269,Soto
+4270,Rendang
+4271,Mie Goreng
+4272,French Fries
+4273,Rendang
+4274,Mie Goreng
+4275,Pizza
+4276,Burger
+4277,Gado-Gado
+4278,French Fries
+4279,Ayam Goreng
+4280,Rawon
+4281,French Fries
+4282,Sate
+4283,Burger
+4284,Nasi Padang
+4285,Mie Goreng
+4286,French Fries
+4287,Rendang
+4288,Mie Goreng
+4289,Mie Goreng
+4290,Ayam Goreng
+4291,Sate
+4292,French Fries
+4293,Soto
+4294,Pizza
+4295,Sate
+4296,Gado-Gado
+4297,Ayam Goreng
+4298,Mie Goreng
+4299,Sate
+4300,Pizza
+4301,Soto
+4302,Sate
+4303,Soto
+4304,Rawon
+4305,Ikan Goreng
+4306,Rawon
+4307,Gado-Gado
+4308,French Fries
+4309,Rendang
+4310,French Fries
+4311,Sate
+4312,Mie Goreng
+4313,Pizza
+4314,Pizza
+4315,Ayam Goreng
+4316,Burger
+4317,Pizza
+4318,Mie Goreng
+4319,Burger
+4320,Ayam Goreng
+4321,Rendang
+4322,Mie Goreng
+4323,Ayam Goreng
+4324,Mie Goreng
+4325,Sate
+4326,Mie Goreng
+4327,Nasi Goreng
+4328,Gado-Gado
+4329,Ayam Goreng
+4330,Nasi Goreng
+4331,Ayam Goreng
+4332,Burger
+4333,Mie Goreng
+4334,Soto
+4335,French Fries
+4336,Ikan Goreng
+4337,Ayam Goreng
+4338,French Fries
+4339,Pizza
+4340,French Fries
+4341,Pizza
+4342,Rendang
+4343,Soto
+4344,Ikan Goreng
+4345,Nasi Goreng
+4346,Mie Goreng
+4347,Mie Goreng
+4348,Ayam Goreng
+4349,Rawon
+4350,Gado-Gado
+4351,French Fries
+4352,Mie Goreng
+4353,Rendang
+4354,French Fries
+4355,Rendang
+4356,French Fries
+4357,Ikan Goreng
+4358,Pizza
+4359,Nasi Goreng
+4360,Mie Goreng
+4361,Pizza
+4362,Sate
+4363,Pizza
+4364,Rawon
+4365,Ayam Goreng
+4366,Gado-Gado
+4367,Mie Goreng
+4368,French Fries
+4369,Ayam Goreng
+4370,Rawon
+4371,Burger
+4372,Nasi Goreng
+4373,Pizza
+4374,French Fries
+4375,French Fries
+4376,Pizza
+4377,Nasi Goreng
+4378,Sate
+4379,Gado-Gado
+4380,Rawon
+4381,Nasi Padang
+4382,French Fries
+4383,Nasi Padang
+4384,French Fries
+4385,French Fries
+4386,Pizza
+4387,Ikan Goreng
+4388,Rendang
+4389,Rawon
+4390,Sate
+4391,Nasi Padang
+4392,French Fries
+4393,Gado-Gado
+4394,Gado-Gado
+4395,Mie Goreng
+4396,Burger
+4397,Ikan Goreng
+4398,Soto
+4399,Rawon
+4400,Ayam Goreng
+4401,Mie Goreng
+4402,Pizza
+4403,Rawon
+4404,Pizza
+4405,Nasi Padang
+4406,Ikan Goreng
+4407,Mie Goreng
+4408,Nasi Goreng
+4409,Burger
+4410,Nasi Padang
+4411,Soto
+4412,Rendang
+4413,Burger
+4414,Nasi Padang
+4415,Burger
+4416,Rawon
+4417,Ikan Goreng
+4418,Pizza
+4419,Sate
+4420,Rawon
+4421,French Fries
+4422,Soto
+4423,Nasi Goreng
+4424,French Fries
+4425,Rendang
+4426,Sate
+4427,French Fries
+4428,Ikan Goreng
+4429,Rendang
+4430,Nasi Goreng
+4431,Soto
+4432,Sate
+4433,Soto
+4434,French Fries
+4435,Nasi Goreng
+4436,Gado-Gado
+4437,Ayam Goreng
+4438,French Fries
+4439,Sate
+4440,Mie Goreng
+4441,Nasi Goreng
+4442,Gado-Gado
+4443,Sate
+4444,Rawon
+4445,Nasi Goreng
+4446,Gado-Gado
+4447,Rawon
+4448,Soto
+4449,Mie Goreng
+4450,Mie Goreng
+4451,Ikan Goreng
+4452,Ikan Goreng
+4453,Mie Goreng
+4454,Mie Goreng
+4455,Soto
+4456,Nasi Padang
+4457,French Fries
+4458,Sate
+4459,Pizza
+4460,Pizza
+4461,Ikan Goreng
+4462,Ikan Goreng
+4463,Nasi Padang
+4464,French Fries
+4465,Rendang
+4466,French Fries
+4467,Pizza
+4468,Burger
+4469,Sate
+4470,Gado-Gado
+4471,Nasi Padang
+4472,French Fries
+4473,Gado-Gado
+4474,Nasi Padang
+4475,Mie Goreng
+4476,Ayam Goreng
+4477,Rendang
+4478,Rendang
+4479,Ayam Goreng
+4480,Gado-Gado
+4481,Soto
+4482,Pizza
+4483,Burger
+4484,Ayam Goreng
+4485,Burger
+4486,Nasi Padang
+4487,Mie Goreng
+4488,Rendang
+4489,Mie Goreng
+4490,Nasi Padang
+4491,Burger
+4492,Sate
+4493,Gado-Gado
+4494,Ikan Goreng
+4495,Rawon
+4496,Sate
+4497,Nasi Goreng
+4498,Nasi Goreng
+4499,Ikan Goreng
+4500,Ayam Goreng
+4501,French Fries
+4502,Ikan Goreng
+4503,Ikan Goreng
+4504,Ikan Goreng
+4505,Rendang
+4506,Burger
+4507,Nasi Padang
+4508,Sate
+4509,French Fries
+4510,French Fries
+4511,Nasi Padang
+4512,Ikan Goreng
+4513,Sate
+4514,Mie Goreng
+4515,Pizza
+4516,Burger
+4517,Pizza
+4518,Burger
+4519,Rawon
+4520,Sate
+4521,Gado-Gado
+4522,Ayam Goreng
+4523,Ikan Goreng
+4524,Rawon
+4525,Mie Goreng
+4526,Soto
+4527,Soto
+4528,Rendang
+4529,French Fries
+4530,Soto
+4531,Nasi Goreng
+4532,Rendang
+4533,Mie Goreng
+4534,Ayam Goreng
+4535,Ikan Goreng
+4536,Nasi Padang
+4537,Sate
+4538,Burger
+4539,Ayam Goreng
+4540,Mie Goreng
+4541,Burger
+4542,Gado-Gado
+4543,Rendang
+4544,Pizza
+4545,Sate
+4546,Ayam Goreng
+4547,Nasi Goreng
+4548,Nasi Padang
+4549,Soto
+4550,Ikan Goreng
+4551,Nasi Goreng
+4552,Mie Goreng
+4553,Ikan Goreng
+4554,Gado-Gado
+4555,Nasi Goreng
+4556,Mie Goreng
+4557,Burger
+4558,Rendang
+4559,Nasi Padang
+4560,French Fries
+4561,Soto
+4562,French Fries
+4563,Mie Goreng
+4564,Mie Goreng
+4565,Mie Goreng
+4566,Rawon
+4567,Burger
+4568,Ayam Goreng
+4569,Gado-Gado
+4570,Mie Goreng
+4571,Ayam Goreng
+4572,Sate
+4573,Ikan Goreng
+4574,Rawon
+4575,French Fries
+4576,Rendang
+4577,Sate
+4578,Nasi Goreng
+4579,Rendang
+4580,French Fries
+4581,Ayam Goreng
+4582,Sate
+4583,Pizza
+4584,Sate
+4585,Nasi Padang
+4586,Soto
+4587,Pizza
+4588,Rawon
+4589,Rawon
+4590,Ikan Goreng
+4591,Ayam Goreng
+4592,Soto
+4593,Rendang
+4594,Soto
+4595,Sate
+4596,Rawon
+4597,Burger
+4598,Gado-Gado
+4599,Sate
+4600,Nasi Padang
+4601,Nasi Goreng
+4602,Rawon
+4603,Gado-Gado
+4604,French Fries
+4605,Ikan Goreng
+4606,Ayam Goreng
+4607,Ikan Goreng
+4608,Gado-Gado
+4609,Nasi Goreng
+4610,Ikan Goreng
+4611,Soto
+4612,Soto
+4613,Mie Goreng
+4614,Soto
+4615,Sate
+4616,Pizza
+4617,Rawon
+4618,Sate
+4619,Pizza
+4620,Burger
+4621,French Fries
+4622,Sate
+4623,Rendang
+4624,Soto
+4625,Rawon
+4626,Sate
+4627,Soto
+4628,Nasi Goreng
+4629,Ayam Goreng
+4630,Sate
+4631,Gado-Gado
+4632,Gado-Gado
+4633,Burger
+4634,French Fries
+4635,Pizza
+4636,French Fries
+4637,Sate
+4638,Rendang
+4639,Mie Goreng
+4640,Soto
+4641,Ikan Goreng
+4642,Sate
+4643,Pizza
+4644,Pizza
+4645,Soto
+4646,Rendang
+4647,Rawon
+4648,French Fries
+4649,Pizza
+4650,Soto
+4651,Ayam Goreng
+4652,Pizza
+4653,Sate
+4654,Pizza
+4655,Soto
+4656,Ikan Goreng
+4657,Rawon
+4658,Burger
+4659,Burger
+4660,Ayam Goreng
+4661,Gado-Gado
+4662,Nasi Goreng
+4663,Gado-Gado
+4664,Gado-Gado
+4665,Burger
+4666,Ayam Goreng
+4667,Pizza
+4668,Pizza
+4669,Nasi Goreng
+4670,Gado-Gado
+4671,Sate
+4672,Soto
+4673,Soto
+4674,Mie Goreng
+4675,Nasi Goreng
+4676,Nasi Padang
+4677,Rawon
+4678,Ayam Goreng
+4679,Ayam Goreng
+4680,Rawon
+4681,Pizza
+4682,Mie Goreng
+4683,Ayam Goreng
+4684,Pizza
+4685,Rendang
+4686,Mie Goreng
+4687,Burger
+4688,Nasi Goreng
+4689,Ayam Goreng
+4690,Nasi Goreng
+4691,Soto
+4692,Rawon
+4693,Gado-Gado
+4694,Gado-Gado
+4695,Mie Goreng
+4696,Nasi Goreng
+4697,French Fries
+4698,Ayam Goreng
+4699,Gado-Gado
+4700,Mie Goreng
+4701,Ikan Goreng
+4702,Soto
+4703,Rawon
+4704,Soto
+4705,Rendang
+4706,French Fries
+4707,Soto
+4708,Burger
+4709,Soto
+4710,Nasi Padang
+4711,Pizza
+4712,Mie Goreng
+4713,Sate
+4714,Mie Goreng
+4715,Sate
+4716,Rawon
+4717,Nasi Goreng
+4718,Soto
+4719,Pizza
+4720,Nasi Padang
+4721,Ayam Goreng
+4722,Ayam Goreng
+4723,Burger
+4724,Pizza
+4725,Pizza
+4726,Nasi Goreng
+4727,Pizza
+4728,Gado-Gado
+4729,Mie Goreng
+4730,Ayam Goreng
+4731,Nasi Padang
+4732,Soto
+4733,Sate
+4734,Soto
+4735,Rawon
+4736,Soto
+4737,Burger
+4738,Pizza
+4739,Nasi Goreng
+4740,Pizza
+4741,Rendang
+4742,Ikan Goreng
+4743,French Fries
+4744,Pizza
+4745,Rawon
+4746,Ikan Goreng
+4747,Rendang
+4748,Nasi Padang
+4749,Nasi Padang
+4750,Rawon
+4751,Ikan Goreng
+4752,Gado-Gado
+4753,Ikan Goreng
+4754,Rendang
+4755,Mie Goreng
+4756,Nasi Padang
+4757,Gado-Gado
+4758,Soto
+4759,Rawon
+4760,Pizza
+4761,Ayam Goreng
+4762,Sate
+4763,Rendang
+4764,Nasi Padang
+4765,Ikan Goreng
+4766,Burger
+4767,Nasi Padang
+4768,Rendang
+4769,Sate
+4770,Soto
+4771,Soto
+4772,Rawon
+4773,Mie Goreng
+4774,Ayam Goreng
+4775,Ayam Goreng
+4776,Nasi Padang
+4777,Sate
+4778,Gado-Gado
+4779,Nasi Goreng
+4780,Rawon
+4781,Soto
+4782,Rawon
+4783,Mie Goreng
+4784,Nasi Goreng
+4785,French Fries
+4786,Gado-Gado
+4787,Burger
+4788,French Fries
+4789,French Fries
+4790,Soto
+4791,Rendang
+4792,French Fries
+4793,Pizza
+4794,Mie Goreng
+4795,Nasi Goreng
+4796,Nasi Padang
+4797,French Fries
+4798,Rendang
+4799,Burger
+4800,Gado-Gado
+4801,Sate
+4802,Soto
+4803,Burger
+4804,Soto
+4805,French Fries
+4806,Gado-Gado
+4807,Gado-Gado
+4808,Burger
+4809,Rendang
+4810,Nasi Padang
+4811,Ikan Goreng
+4812,French Fries
+4813,Ayam Goreng
+4814,Pizza
+4815,Ayam Goreng
+4816,French Fries
+4817,Nasi Padang
+4818,French Fries
+4819,Nasi Padang
+4820,Soto
+4821,French Fries
+4822,French Fries
+4823,Sate
+4824,Gado-Gado
+4825,Nasi Goreng
+4826,Sate
+4827,Soto
+4828,Rawon
+4829,Rendang
+4830,Gado-Gado
+4831,Ikan Goreng
+4832,Ikan Goreng
+4833,Nasi Goreng
+4834,Ayam Goreng
+4835,Ayam Goreng
+4836,Ikan Goreng
+4837,Pizza
+4838,Rendang
+4839,Nasi Goreng
+4840,Nasi Padang
+4841,Nasi Padang
+4842,Rendang
+4843,Nasi Goreng
+4844,Soto
+4845,Sate
+4846,Nasi Goreng
+4847,Soto
+4848,Nasi Padang
+4849,Ikan Goreng
+4850,Rendang
+4851,Burger
+4852,Sate
+4853,Nasi Padang
+4854,Burger
+4855,Burger
+4856,Sate
+4857,French Fries
+4858,Pizza
+4859,Ikan Goreng
+4860,French Fries
+4861,Ikan Goreng
+4862,Nasi Padang
+4863,Rawon
+4864,Gado-Gado
+4865,Pizza
+4866,Rawon
+4867,Gado-Gado
+4868,Ayam Goreng
+4869,Nasi Padang
+4870,Pizza
+4871,Rawon
+4872,Nasi Goreng
+4873,Rawon
+4874,Burger
+4875,French Fries
+4876,Rendang
+4877,Pizza
+4878,Nasi Goreng
+4879,French Fries
+4880,Ayam Goreng
+4881,Sate
+4882,Pizza
+4883,Gado-Gado
+4884,Nasi Padang
+4885,Mie Goreng
+4886,Rendang
+4887,Ikan Goreng
+4888,Burger
+4889,Mie Goreng
+4890,Nasi Padang
+4891,Nasi Padang
+4892,Soto
+4893,Rawon
+4894,Burger
+4895,Sate
+4896,Rendang
+4897,Burger
+4898,Ayam Goreng
+4899,Rawon
+4900,Mie Goreng
+4901,Ikan Goreng
+4902,Pizza
+4903,Pizza
+4904,Pizza
+4905,Nasi Padang
+4906,Ikan Goreng
+4907,Rawon
+4908,Burger
+4909,Ikan Goreng
+4910,Sate
+4911,Mie Goreng
+4912,Rawon
+4913,French Fries
+4914,Nasi Padang
+4915,Nasi Goreng
+4916,Gado-Gado
+4917,Mie Goreng
+4918,Rawon
+4919,Rendang
+4920,Ikan Goreng
+4921,Ikan Goreng
+4922,Gado-Gado
+4923,Sate
+4924,Burger
+4925,French Fries
+4926,Mie Goreng
+4927,French Fries
+4928,Ayam Goreng
+4929,Rendang
+4930,Sate
+4931,Rendang
+4932,Rawon
+4933,Gado-Gado
+4934,Nasi Goreng
+4935,Burger
+4936,Pizza
+4937,Burger
+4938,Rawon
+4939,Nasi Padang
+4940,Nasi Goreng
+4941,Ikan Goreng
+4942,Rendang
+4943,Pizza
+4944,Gado-Gado
+4945,Ayam Goreng
+4946,Rendang
+4947,Burger
+4948,Mie Goreng
+4949,Ikan Goreng
+4950,Gado-Gado
+4951,Burger
+4952,Soto
+4953,Rendang
+4954,Gado-Gado
+4955,Pizza
+4956,Rawon
+4957,Rawon
+4958,Rawon
+4959,Nasi Goreng
+4960,Ikan Goreng
+4961,Ayam Goreng
+4962,Ayam Goreng
+4963,Nasi Padang
+4964,Ikan Goreng
+4965,Mie Goreng
+4966,Nasi Padang
+4967,Rendang
+4968,Rawon
+4969,Burger
+4970,Rendang
+4971,Soto
+4972,Soto
+4973,Nasi Goreng
+4974,Ayam Goreng
+4975,French Fries
+4976,Soto
+4977,Rendang
+4978,Pizza
+4979,Ikan Goreng
+4980,Ayam Goreng
+4981,Mie Goreng
+4982,Ayam Goreng
+4983,French Fries
+4984,Mie Goreng
+4985,Sate
+4986,Rendang
+4987,Ikan Goreng
+4988,Rendang
+4989,Nasi Goreng
+4990,Nasi Goreng
+4991,Burger
+4992,Sate
+4993,Soto
+4994,Nasi Padang
+4995,Rendang
+4996,French Fries
+4997,Burger
+4998,Ikan Goreng
+4999,Ayam Goreng
+5000,Nasi Goreng
+5001,Rendang
+5002,Rendang
+5003,Sate
+5004,Nasi Goreng
+5005,Ikan Goreng
+5006,Mie Goreng
+5007,Rendang
+5008,Rawon
+5009,Sate
+5010,Ayam Goreng
+5011,Mie Goreng
+5012,Sate
+5013,Ayam Goreng
+5014,Ayam Goreng
+5015,Rawon
+5016,Ikan Goreng
+5017,Mie Goreng
+5018,Sate
+5019,Mie Goreng
+5020,Rendang
+5021,Gado-Gado
+5022,Ikan Goreng
+5023,Soto
+5024,Mie Goreng
+5025,Mie Goreng
+5026,Rawon
+5027,Gado-Gado
+5028,Gado-Gado
+5029,Nasi Goreng
+5030,French Fries
+5031,French Fries
+5032,Rendang
+5033,Rawon
+5034,Soto
+5035,Sate
+5036,Nasi Goreng
+5037,French Fries
+5038,Ayam Goreng
+5039,Ayam Goreng
+5040,Mie Goreng
+5041,Nasi Goreng
+5042,Gado-Gado
+5043,Soto
+5044,Gado-Gado
+5045,Rendang
+5046,Nasi Padang
+5047,Sate
+5048,Ikan Goreng
+5049,Gado-Gado
+5050,Mie Goreng
+5051,Gado-Gado
+5052,French Fries
+5053,Rendang
+5054,Ayam Goreng
+5055,Burger
+5056,Pizza
+5057,Burger
+5058,French Fries
+5059,Nasi Goreng
+5060,Pizza
+5061,Nasi Goreng
+5062,Nasi Goreng
+5063,French Fries
+5064,Ayam Goreng
+5065,Mie Goreng
+5066,Nasi Padang
+5067,Rawon
+5068,Burger
+5069,Nasi Padang
+5070,Ikan Goreng
+5071,Gado-Gado
+5072,Mie Goreng
+5073,Ikan Goreng
+5074,French Fries
+5075,French Fries
+5076,Burger
+5077,Burger
+5078,Sate
+5079,Ayam Goreng
+5080,Sate
+5081,Gado-Gado
+5082,Nasi Goreng
+5083,Burger
+5084,Soto
+5085,Rendang
+5086,Rawon
+5087,Ikan Goreng
+5088,Nasi Padang
+5089,Nasi Padang
+5090,French Fries
+5091,Soto
+5092,Rawon
+5093,French Fries
+5094,Pizza
+5095,Ikan Goreng
+5096,Burger
+5097,Pizza
+5098,Nasi Padang
+5099,Sate
+5100,Rendang
+5101,Burger
+5102,Gado-Gado
+5103,Rawon
+5104,Gado-Gado
+5105,Soto
+5106,French Fries
+5107,Mie Goreng
+5108,Nasi Padang
+5109,Nasi Goreng
+5110,Ikan Goreng
+5111,Burger
+5112,Mie Goreng
+5113,Nasi Padang
+5114,Ayam Goreng
+5115,Rawon
+5116,Sate
+5117,Mie Goreng
+5118,Rendang
+5119,Ikan Goreng
+5120,Ikan Goreng
+5121,Pizza
+5122,Pizza
+5123,Gado-Gado
+5124,Nasi Goreng
+5125,French Fries
+5126,Soto
+5127,Burger
+5128,Nasi Padang
+5129,Nasi Padang
+5130,Nasi Goreng
+5131,Burger
+5132,French Fries
+5133,Rawon
+5134,Mie Goreng
+5135,Burger
+5136,Rendang
+5137,Gado-Gado
+5138,Mie Goreng
+5139,Mie Goreng
+5140,Rawon
+5141,Rendang
+5142,Mie Goreng
+5143,French Fries
+5144,Burger
+5145,French Fries
+5146,Ayam Goreng
+5147,Nasi Goreng
+5148,Mie Goreng
+5149,Burger
+5150,Nasi Padang
+5151,Burger
+5152,Ikan Goreng
+5153,French Fries
+5154,Sate
+5155,Mie Goreng
+5156,Pizza
+5157,Ikan Goreng
+5158,Ikan Goreng
+5159,Pizza
+5160,Nasi Padang
+5161,Ayam Goreng
+5162,Sate
+5163,Ayam Goreng
+5164,Burger
+5165,Sate
+5166,Pizza
+5167,Mie Goreng
+5168,Ayam Goreng
+5169,Gado-Gado
+5170,Ayam Goreng
+5171,Soto
+5172,Pizza
+5173,Nasi Padang
+5174,Gado-Gado
+5175,Gado-Gado
+5176,Ikan Goreng
+5177,French Fries
+5178,Nasi Goreng
+5179,Sate
+5180,Nasi Padang
+5181,Nasi Goreng
+5182,Nasi Goreng
+5183,Burger
+5184,Nasi Padang
+5185,Nasi Padang
+5186,Pizza
+5187,Sate
+5188,Rendang
+5189,Nasi Goreng
+5190,Rawon
+5191,Nasi Padang
