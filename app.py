@@ -11,6 +11,10 @@ st.set_page_config(page_title="CBIR Makanan Indonesia", page_icon="🍛", layout
 
 ART = Path(__file__).parent / "artifacts" / "artifacts"
 IMG_SIZE = 224
+AUTHORS = [
+    ("Naufal Dimas Raya", "202310370311391"),
+    ("Rachel Amanda Fausta", "202310370311386"),
+]
 
 
 # ---------------------------------------------------------------- model & data
@@ -72,7 +76,8 @@ G, meta = load_gallery()
 st.title("🍛 CBIR Makanan Khas Indonesia")
 st.caption(
     f"Temu kembali citra berbasis konten · ekstraksi fitur **{cfg['model']}** (fine-tuning + augmentasi) "
-    f"· cosine similarity · galeri {len(meta):,} citra, {len(cfg['classes'])} kelas"
+    f"· cosine similarity · galeri {len(meta):,} citra, {len(cfg['classes'])} kelas  \n"
+    f"Oleh: {' & '.join(n for n, _ in AUTHORS)}"
 )
 
 tab_cari, tab_tentang = st.tabs(["🔍 Pencarian", "📊 Tentang & hasil eksperimen"])
@@ -82,6 +87,10 @@ with tab_cari:
         st.header("Pengaturan")
         k = st.select_slider("Jumlah hasil (Top-K)", options=[5, 10, 20], value=10)
         sumber = st.radio("Sumber citra kueri", ["Unggah gambar", "Contoh dari dataset"])
+        st.divider()
+        st.markdown("**Dibuat oleh**")
+        for nama, nim in AUTHORS:
+            st.caption(f"{nama}  \n{nim}")
 
     query_img = None
     if sumber == "Unggah gambar":
@@ -151,3 +160,8 @@ Galeri = data latih + validasi (70% + 10%). Citra kueri uji (20%) tidak masuk ga
         st.dataframe(pd.read_csv(tabel).round(4), use_container_width=True, hide_index=True)
     st.subheader("Kelas pada galeri")
     st.write(", ".join(cfg["classes"]))
+    st.divider()
+    st.subheader("Tim penyusun")
+    for nama, nim in AUTHORS:
+        st.write(f"**{nama}** · {nim}")
+    st.caption("Informatika (Data Science), Universitas Muhammadiyah Malang")
